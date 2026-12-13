@@ -125,7 +125,8 @@ lawyer, contact the **National Legal Aid Service**: toll free **0800 720 640**.
 **If your rights are violated:**
 
 - **Write it down the same day:** what happened, when, where, who, and witnesses. Keep medical records and photos.
-- **Complain to the right commission** (table above). Keep the reference number.
+- **Complain to the right commission** (table above). Keep the reference number. For the police, there's a
+  [complaint letter you can copy](../LETTERS.md#3-complain-about-a-police-officer).
 - **Go to court** if needed. It's your right, and starting the case is free.
 
 ## Where to go
