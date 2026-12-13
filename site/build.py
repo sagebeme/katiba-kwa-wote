@@ -23,6 +23,7 @@ CHECKED = "27 November 2026"
 # Source Markdown file -> output page, relative to docs/.
 PAGES = {
     "WHERE-TO-GO.md": "where-to-go.html",
+    "LETTERS.md": "letters.html",
     "GLOSSARY.md": "glossary.html",
     "checklists/election-2027-checklist.md": "checklist.html",
     "SOURCES.md": "sources.html",
@@ -43,8 +44,8 @@ LESSON_ART = {
     "09": ("09_phone-forwarded", "A phone showing a message forwarded many times, with the words: Is this true? Check first."),
 }
 
-NAV = [("Lessons", "index.html#lessons"), ("Where to go", "where-to-go.html"), ("Glossary", "glossary.html"),
-       ("Checklist", "checklist.html")]
+NAV = [("Lessons", "index.html#lessons"), ("Where to go", "where-to-go.html"), ("Letters", "letters.html"),
+       ("Glossary", "glossary.html"), ("Checklist", "checklist.html")]
 
 CITE_OPENERS = ("(Art ", "(Arts ", "(Election Offences Act", "(Elections Act", "(County Governments Act",
                 "(s.", "(section ")
@@ -118,7 +119,7 @@ def render_markdown(src: Path, page: str, lesson_list: list[dict]) -> tuple[str,
     text = re.sub(r"^# .+\n", "", text, count=1, flags=re.M)
     text = re.sub(r"^\*\*(Next|Back to):\*\*.*$", "", text, flags=re.M)
     text = text.replace("<details>", '<details markdown="1">')
-    body = markdown.markdown(text, extensions=["tables", "md_in_html", "sane_lists", "smarty"])
+    body = markdown.markdown(text, extensions=["tables", "md_in_html", "sane_lists", "smarty", "fenced_code", "toc"])
 
     summary = ""
     match = re.search(r"<blockquote>\s*(<p><strong>Kwa ufupi \(Kiswahili\):</strong>.*?</p>)\s*</blockquote>", body, re.S)
@@ -193,7 +194,7 @@ def shell(page: str, title: str, description: str, main: str, current: str = "")
     <p class="colophon-mark"><a href="{rel(page, 'index.html')}">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked {CHECKED}; lesson 9, 14 December 2026.</p>
+      and it takes no side in any election. Last checked {CHECKED}; lesson 9 and the letters, 14 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="{REPO_URL}/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="{rel(page, 'assets/fonts/OFL.txt')}">SIL Open Font License</a>).</p>
@@ -258,6 +259,30 @@ def lesson_page(les: dict, all_lessons: list[dict]) -> str:
     return shell(page, f"{title} | Katiba kwa Wote", f"Lesson {int(les['num'])} of a plain-language course on the Constitution of Kenya: {title}.", main)
 
 
+# Adds a Copy button above each letter; without scripts the letters are still there to select by hand.
+COPY_SCRIPT = """
+<script>
+document.querySelectorAll('.prose pre').forEach((letter) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'copy';
+  button.textContent = 'Copy this letter';
+  button.setAttribute('aria-live', 'polite');
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(letter.textContent.trim());
+      button.textContent = 'Copied. Now fill in the [brackets]';
+    } catch {
+      getSelection().selectAllChildren(letter);
+      button.textContent = 'Selected. Press and hold, or Ctrl+C, to copy';
+    }
+    setTimeout(() => { button.textContent = 'Copy this letter'; }, 4000);
+  });
+  letter.before(button);
+});
+</script>"""
+
+
 def doc_page(src: str, page: str, all_lessons: list[dict]) -> str:
     """Build a reference page (directory, glossary, checklist, sources) from its Markdown."""
     title, summary, _meta, body = render_markdown(ROOT / src, page, all_lessons)
@@ -270,7 +295,7 @@ def doc_page(src: str, page: str, all_lessons: list[dict]) -> str:
       <div class="prose">{body}</div>
     </div>
   </div>
-</article>"""
+</article>{COPY_SCRIPT if "<pre>" in body else ""}"""
     return shell(page, f"{title} | Katiba kwa Wote", f"{title}: part of a plain-language course on the Constitution of Kenya.", main, page)
 
 
