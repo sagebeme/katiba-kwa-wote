@@ -1,7 +1,7 @@
 # Sources
 
 Every legal fact in this course was checked against the official text, not memory. This page says where each one
-comes from, so you can check it yourself. **Checked on Friday, 27 November 2026** (Lesson 9: **Monday, 14 December 2026**).
+comes from, so you can check it yourself. **Checked on Friday, 27 November 2026** (Lesson 9 and the letters: **Monday, 14 December 2026**).
 
 ## The Constitution
 
@@ -31,9 +31,14 @@ comes from, so you can check it yourself. **Checked on Friday, 27 November 2026*
 |---|---|---|
 | **Election Offences Act, 2016** (No. 37 of 2016) | s.5 (ballot offences), s.9 (bribery: KES 2m / 6 years), s.10 (undue influence), s.11 (violence), s.12 (security organs), s.13(b) and (k) (false withdrawal; information meant to disrupt, frighten or unlawfully influence: KES 500,000 / 5 years), s.14 (public resources), s.18 (time off to vote), s.20 (code of conduct), s.21 (DPP prosecutes), s.22 (within 12 months) | [kenyalaw.org/akn/ke/act/2016/37](https://kenyalaw.org/akn/ke/act/2016/37/eng@2022-12-31) |
 | **Elections Act, 2011** (No. 24 of 2011) | ss.45–48 (recall of an MP), s.75 (county election petitions: Governor to the High Court, MCA to a Resident Magistrate's Court, 6 months), s.76 (file within 28 days, serve within 15) | [kenyalaw.org/akn/ke/act/2011/24](https://kenyalaw.org/akn/ke/act/2011/24/eng@2022-12-31) |
-| **County Governments Act, 2012** (No. 17 of 2012) | s.27–28 (recall of an MCA, as amended by Act No. 11 of 2020), s.33 (removal of a Governor), s.87 and s.91 (citizen participation) | [kenyalaw.org/akn/ke/act/2012/17](https://kenyalaw.org/akn/ke/act/2012/17/eng@2022-12-31) |
+| **County Governments Act, 2012** (No. 17 of 2012) | s.15 (petitions to the county assembly), s.27–28 (recall of an MCA, as amended by Act No. 11 of 2020), s.33 (removal of a Governor), s.87 and s.91 (citizen participation) | [kenyalaw.org/akn/ke/act/2012/17](https://kenyalaw.org/akn/ke/act/2012/17/eng@2022-12-31) |
 | **National Cohesion and Integration Act, 2008** (No. 12 of 2008) | s.13 (hate speech: KES 1m / 3 years), s.62 (ethnic or racial contempt: KES 1m / 5 years) | [kenyalaw.org/akn/ke/act/2008/12](https://kenyalaw.org/akn/ke/act/2008/12/eng@2022-12-31) |
 | **Elections (General) Regulations, 2012** (Legal Notice 128 of 2012) | reg. 79(2) (Forms 34A to 39A), reg. 79(2A) (results announced, copied to agents and put up at the polling station; added by L.N. 72 of 2017) | [kenyalaw.org/akn/ke/act/ln/2012/128](https://kenyalaw.org/akn/ke/act/ln/2012/128/eng@2022-12-31) |
+| **Access to Information Act, 2016** (No. 31 of 2016) | s.4(2) (your reason doesn't matter), s.8 (how to ask), s.9 (21 days, 48 hours, silence is refusal), s.10 (transfer), s.12 (fees), s.14 (review within 30 days) | [kenyalaw.org/akn/ke/act/2016/31](https://kenyalaw.org/akn/ke/act/2016/31/eng@2022-12-31) |
+| **Access to Information (General) Regulations, 2023** (Legal Notice 161 of 2023) | reg. 13 and Form ATI 1 (request), reg. 24 and Form ATI 6 (review) | [ombudsman.go.ke (PDF)](https://www.ombudsman.go.ke/sites/default/files/2024-05/THE%20ACCESS%20TO%20INFORMATION%20%28GENERAL%29%20REGULATIONS%2C%202023.pdf) |
+| **Petition to County Assemblies (Procedure) Act, 2020** (No. 15 of 2020) | s.3 (form), s.4 (presenting it), s.5 (what happens next), s.6 (public register), Schedule (the form itself) | [kenyalaw.org/akn/ke/act/2020/15](https://kenyalaw.org/akn/ke/act/2020/15/eng@2022-12-31) |
+| **Petitions to Parliament (Procedure) Act, 2012** (No. 22 of 2012) | ss.3 to 6, Schedule (the form itself) | [kenyalaw.org/akn/ke/act/2012/22](https://kenyalaw.org/akn/ke/act/2012/22/eng@2022-12-31) |
+| **Independent Policing Oversight Authority Act, 2011** (No. 35 of 2011) | s.24 (complaints, confidentiality), s.26 (matters before a court) | [kenyalaw.org/akn/ke/act/2011/35](https://kenyalaw.org/akn/ke/act/2011/35/eng@2022-12-31) |
 
 ## Court decisions
 
@@ -54,7 +59,7 @@ Every contact on [WHERE-TO-GO.md](WHERE-TO-GO.md) came from these pages:
 - IEBC: [iebc.or.ke](https://www.iebc.or.ke), [how to register](https://www.iebc.or.ke/registration/?how), [verify.iebc.or.ke](https://verify.iebc.or.ke), election date from the home-page countdown ("10th August 2027 General Election")
 - NCIC: [cohesion.go.ke](https://cohesion.go.ke)
 - EACC: [eacc.go.ke/en/default/contact-us/](https://eacc.go.ke/en/default/contact-us/)
-- IPOA: [ipoa.go.ke](https://www.ipoa.go.ke)
+- IPOA: [ipoa.go.ke](https://www.ipoa.go.ke), [questions and answers](https://www.ipoa.go.ke/ipoa/faqs), [complaint form, IPOA Form 3 (PDF)](https://www.ipoa.go.ke/frontAssets/forms/COMPLAINT%20FORM.pdf)
 - KNCHR: [knchr.org/Contact-Us](https://www.knchr.org/Contact-Us)
 - Commission on Administrative Justice (Ombudsman): [ombudsman.go.ke](https://www.ombudsman.go.ke)
 - NGEC: [ngeckenya.org](https://www.ngeckenya.org)

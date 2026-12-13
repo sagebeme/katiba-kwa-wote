@@ -116,8 +116,10 @@ your vote, and the **everyday checks** in this lesson matter so much.
 
 - **Go to one budget forum this year**, or send one written comment. Keep a copy.
 - **Ask for documents** under your right to information (Art 35): your ward's projects, tenders, payments.
+  There's a [letter you can copy](../LETTERS.md#1-ask-a-government-office-for-information).
 - **Sit in the public gallery** of your county assembly once. It's your right (Art 196).
-- **Start or sign a petition** to your county assembly, or to Parliament (Art 119).
+- **Start or sign a petition** to your county assembly, or to Parliament (Art 119). Use the
+  [petition form](../LETTERS.md#2-petition-your-county-assembly-or-parliament).
 - **For a recall**, collect evidence of the grounds first, and talk to IEBC and a lawyer before collecting signatures.
 
 ## Where to go

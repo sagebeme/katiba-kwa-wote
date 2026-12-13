@@ -32,6 +32,8 @@ Read the lessons in order, or jump to the one you need today. Each takes about 1
 ### Also in this course
 
 - **[Where to go](WHERE-TO-GO.md):** every office, hotline and website, checked on the offices' own sites.
+- **[Letters you can copy](LETTERS.md):** ask for information, petition your county assembly or Parliament, complain
+  about a police officer.
 - **[Glossary](GLOSSARY.md):** the legal words, explained once, in plain language.
 - **[2027 election checklist](checklists/election-2027-checklist.md):** print it, tick it.
 - **[Sources](SOURCES.md):** every Article, Act and case used, with links.
@@ -51,7 +53,7 @@ Read the lessons in order, or jump to the one you need today. Each takes about 1
 - **Otieno and Akinyi are made up.** They stand in for you and your neighbours. Every example with numbers says so
   when the numbers are made up.
 
-Last checked: **Friday, 27 November 2026** (Lesson 9: **Monday, 14 December 2026**).
+Last checked: **Friday, 27 November 2026** (Lesson 9 and the letters: **Monday, 14 December 2026**).
 
 > **Please note:** this course explains the law in everyday language. It is **not legal advice**. For your own case,
 > speak to an advocate, or contact the **National Legal Aid Service** (toll free 0800 720 640). The course takes **no

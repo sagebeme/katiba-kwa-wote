@@ -1,7 +1,7 @@
 """Check the course files for the three mistakes that matter most.
 
 1. Every lesson has its required sections ("Kwa ufupi", "What you can do", "Where to go", "Quick quiz").
-2. Every phone number or short code in the lessons and checklists also appears in WHERE-TO-GO.md,
+2. Every phone number or short code in the lessons, checklists and letters also appears in WHERE-TO-GO.md,
    which is the one list of numbers checked against official websites.
 3. Every relative Markdown link points to a file that exists.
 
@@ -48,7 +48,7 @@ def main() -> int:
                 problems.append(f"{path.relative_to(ROOT)}: missing section '{section}'")
 
     directory = digits((ROOT / "WHERE-TO-GO.md").read_text(encoding="utf-8"))
-    for path in lessons + sorted((ROOT / "checklists").glob("*.md")):
+    for path in lessons + sorted((ROOT / "checklists").glob("*.md")) + [ROOT / "LETTERS.md"]:
         for number in numbers_in(path.read_text(encoding="utf-8")):
             if number not in directory:
                 problems.append(f"{path.relative_to(ROOT)}: number {number} is not in WHERE-TO-GO.md")
