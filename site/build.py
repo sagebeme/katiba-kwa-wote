@@ -40,6 +40,7 @@ LESSON_ART = {
     "06": ("17_market-gate-dawn", "Two figures at a market gate at dawn: a trader and a county askari."),
     "07": ("22_akinyi-stall", "A trader standing behind her market stall of tomatoes."),
     "08": ("06_courthouse", "The front of a courthouse with columns and wide steps."),
+    "09": ("09_phone-forwarded", "A phone showing a message forwarded many times, with the words: Is this true? Check first."),
 }
 
 NAV = [("Lessons", "index.html#lessons"), ("Where to go", "where-to-go.html"), ("Glossary", "glossary.html"),
@@ -192,7 +193,7 @@ def shell(page: str, title: str, description: str, main: str, current: str = "")
     <p class="colophon-mark"><a href="{rel(page, 'index.html')}">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked {CHECKED}.</p>
+      and it takes no side in any election. Last checked {CHECKED}; lesson 9, 14 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="{REPO_URL}/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="{rel(page, 'assets/fonts/OFL.txt')}">SIL Open Font License</a>).</p>
@@ -291,6 +292,10 @@ FINDER = [
      "Every adult citizen has the right to be registered, at one registration centre only.",
      "Art 38(3), 83", "Check your details at verify.iebc.or.ke with your ID number and year of birth.",
      "Your IEBC constituency office", "02"),
+    ("fake", "Is this election message true?",
+     "Passing on information meant to disrupt an election or spread fear is a crime.",
+     "Election Offences Act, s.13(k)", "Don’t forward it yet. Type iebc.or.ke yourself and look for the notice there.",
+     "IEBC, or PesaCheck on WhatsApp, +254 780 542626", "09"),
     ("fee", "My county raised a fee unasked",
      "County assemblies must let the public take part in their business, including fees and budgets.",
      "Art 196", "Ask for the county Finance Bill, and put your objection in writing.",
@@ -350,7 +355,7 @@ def home(all_lessons: list[dict]) -> str:
 <section class="hero container">
   <div class="hero-text">
     <h1>Your Constitution, in plain words.</h1>
-    <p class="lede">Eight short lessons before Kenya votes on 10 August 2027.</p>
+    <p class="lede">Nine short lessons before Kenya votes on 10 August 2027.</p>
     <p class="hero-actions"><a class="button" href="{rel(page, all_lessons[0]['out'])}">Start lesson 1</a>
     <a class="quiet-link" href="#help">I need help right now</a></p>
   </div>
@@ -374,7 +379,7 @@ def home(all_lessons: list[dict]) -> str:
 </section>
 
 <section class="contents container" id="lessons" aria-labelledby="lessons-h">
-  <h2 id="lessons-h">Eight lessons, about ten minutes each.</h2>
+  <h2 id="lessons-h">Nine lessons, about ten minutes each.</h2>
   <ol class="rows">{rows}
   </ol>
 </section>
