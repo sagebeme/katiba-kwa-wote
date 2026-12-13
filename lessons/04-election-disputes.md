@@ -75,7 +75,7 @@ instead, or order a fresh election (Elections Act, s.75(3)).
 ## What you can do
 
 - **Note the result announced at your polling station** (it's announced publicly, Art 86(b)). A photo of the posted
-  result, if allowed, is useful evidence.
+  result, if allowed, is useful evidence. [Lesson 11](11-follow-the-count.md) shows how to read it.
 - **Volunteer** as a party agent or with an accredited observer group, if you want to watch the count.
 - **Don't spread "results" from unofficial sources.** Wait for IEBC's declaration, and for the court if there's a
   dispute.

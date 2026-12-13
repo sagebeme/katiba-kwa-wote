@@ -29,6 +29,7 @@ Read the lessons in order, or jump to the one you need today. Each takes about 1
 | 8 | [If you're arrested, or your rights are violated](lessons/08-arrested-or-rights-violated.md) | The 24-hour rule, a fair trial, habeas corpus, and where to complain | 22, 23, 25, 49 to 51 |
 | 9 | [Is this message true? Spotting fake election news](lessons/09-spotting-fake-election-news.md) | The two-minute check, where real results are posted, and what the law says about false news | 33, 35, 86 |
 | 10 | [Lost ID, disability, abroad or in prison: how you can still vote](lessons/10-voting-in-special-situations.md) | What to do if your way to the ballot box isn't the usual one, and IEBC's dates | 38, 54, 82, 83 |
+| 11 | [After 5 p.m.: how to follow the count](lessons/11-follow-the-count.md) | How votes are counted, how to read the results form, and how to compare it with IEBC's website | 86, 138, 140 |
 
 ### Also in this course
 
@@ -54,7 +55,7 @@ Read the lessons in order, or jump to the one you need today. Each takes about 1
 - **Otieno and Akinyi are made up.** They stand in for you and your neighbours. Every example with numbers says so
   when the numbers are made up.
 
-Last checked: **Friday, 27 November 2026** (Lessons 9 and 10, the registration dates and the letters: **Monday, 14 December 2026**).
+Last checked: **Friday, 27 November 2026** (Lessons 9 to 11, the registration dates and the letters: **Monday, 14 December 2026**).
 
 > **Please note:** this course explains the law in everyday language. It is **not legal advice**. For your own case,
 > speak to an advocate, or contact the **National Legal Aid Service** (toll free 0800 720 640). The course takes **no
