@@ -29,12 +29,15 @@ Words in the order of the alphabet. The Kiswahili word is in brackets where ther
 | **Election petition** | A court case challenging an election result. | Art 87, 140; Lesson 4 |
 | **Electorate** | All the registered voters in an area. | |
 | **Equitable share** | The fair share of national money that goes to the counties: at least 15%. | Art 203 |
+| **Fact-checker** | Someone whose job is to find out whether a claim, photo or video is true, and to publish the answer with proof. | Lesson 9 |
+| **Form 34A** | The paper showing the presidential result at one polling station. A copy must be put up there for the public. Forms 35A to 39A do the same for the other five seats. | Lesson 9 |
 | **Habeas corpus** | A court order to the people holding someone: bring that person before the court. Can never be limited. | Art 25(d), 51(2) |
 | **Hate speech** (matamshi ya chuki) | Words meant to stir up hatred against people because of their ethnicity, race or another ground. Not protected by free speech. | Art 33(2); Lesson 3 |
 | **Impeachment** | Removing a President or Governor from office through a vote by elected representatives. | Art 145, 181 |
 | **Independent candidate** | A candidate who stands without a political party. | Art 85, 99, 193 |
 | **Injunction** | A court order telling someone to stop doing something, or to do something. | Art 23(3) |
 | **MCA** | Member of the County Assembly. Represents a ward. | Art 177 |
+| **Misinformation and disinformation** (habari za uongo) | False information. *Mis*information is shared by someone who believes it. *Dis*information is spread on purpose, to deceive. | Lesson 9 |
 | **MP** | Member of Parliament. Usually means the member for a constituency in the National Assembly. | Art 97 |
 | **National Assembly** | The house of Parliament with 290 constituency MPs, 47 Woman Members and 12 nominated members. | Art 95, 97 |
 | **Nominated member** | A member chosen from a party list instead of being directly elected, to represent special groups or balance gender. | Art 97(1)(c), 98, 177 |

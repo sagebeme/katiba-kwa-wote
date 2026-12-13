@@ -1,6 +1,7 @@
 # Where to go: who to call, and for what
 
-Every number and address on this page was copied from that office's own website on **Friday, 27 November 2026**.
+Every number and address on this page was copied from that office's own website on **Friday, 27 November 2026**
+(PesaCheck: **Monday, 14 December 2026**).
 Numbers change. Before you rely on one, open the website next to it and check.
 
 > **Rule for this course:** a phone number appears in a lesson only if it is on this page first.
@@ -24,6 +25,7 @@ Numbers change. Before you rely on one, open the website next to it and check.
 | Report a human rights violation | **KNCHR** | SMS **22359** · complaint@knchr.org |
 | Complain that a government office ignored me, delayed me or treated me unfairly | **Ombudsman (CAJ)** | Toll free **0800 221 349** · info@ombudsman.go.ke |
 | Report discrimination because of gender, disability, age or another reason | **NGEC** | Toll free **0800 720 187** · info@ngeckenya.org |
+| Check whether an election message, photo or video is true | **IEBC** (official notices), or **PesaCheck** (independent fact-checkers) | [iebc.or.ke](https://www.iebc.or.ke) · PesaCheck WhatsApp +254 780 542626 |
 | Get free legal help because I can't afford a lawyer | **National Legal Aid Service** | Toll free **0800 720 640** · info@nlas.go.ke |
 | Read the real words of the Constitution or any law | **Kenya Law** | [kenyalaw.org](https://kenyalaw.org) (free) |
 
@@ -37,6 +39,8 @@ Numbers change. Before you rely on one, open the website next to it and check.
   electoral code of conduct, and does voter education (Constitution, Art 88(4)).
 - **Website:** [iebc.or.ke](https://www.iebc.or.ke)
 - **Check your registration:** [verify.iebc.or.ke](https://verify.iebc.or.ke). You type your ID or passport number and your year of birth.
+- **Official social media:** [@IEBCKenya on X](https://x.com/iebckenya) and [Facebook](https://www.facebook.com/IEBCKenya/), as linked from its website
+- **Jobs:** [jobs.iebc.or.ke](https://jobs.iebc.or.ke)
 - **Phone:** (254) 020 2877000
 - **Email:** info@iebc.or.ke
 - **Head office:** Anniversary Towers, 6th Floor, University Way, Nairobi. P.O. Box 45371-00100.
@@ -117,6 +121,16 @@ Numbers change. Before you rely on one, open the website next to it and check.
 - **Toll free:** 0800 720 640
 - **Email:** info@nlas.go.ke
 
+### PesaCheck: independent fact-checkers
+
+- **What it does:** checks claims, photos and videos, and publishes whether they're true. It is **not** a government
+  office, and it can't check everything it's sent.
+- **Website:** [pesacheck.org](https://pesacheck.org), with a [Kiswahili section](https://pesacheck.org/tag/swahili/)
+- **WhatsApp:** +254 780 542626
+- **Phone:** +254 769 014382
+- **Email:** hello@pesacheck.org
+- **Office:** Nairobi Garage, 8th Floor, Pinetree Plaza, Kamburu Drive, Nairobi
+
 ### Courts and the law itself
 
 - **The Judiciary:** [judiciary.go.ke](https://judiciary.go.ke). You can go to the High Court yourself if your rights
@@ -136,5 +150,7 @@ We could not open these offices' own pages, so we left their numbers out:
 - **The police emergency number.** The National Police Service website (nationalpolice.go.ke) would not load
   because of a security-certificate error on 27 November 2026. In an emergency, go to the nearest police station.
 - **An IEBC SMS code for checking registration.** See the IEBC note above.
+- **Africa Check's WhatsApp line.** [africacheck.org](https://africacheck.org) also checks claims about Kenya, but its
+  contact page wouldn't open for us on 14 December 2026. Look for the number on its website.
 
-If you can point us to the office's own page for either one, please open an issue.
+If you can point us to the office's own page for any of these, please open an issue.

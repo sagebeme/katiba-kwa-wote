@@ -27,6 +27,8 @@ Print this, or screenshot it. Tick each box.
 - [ ] I refused money for my vote. (Giving **and** taking are crimes: up to KES 2 million, six years, or both.
       [Lesson 3](../lessons/03-election-crimes-and-reporting.md))
 - [ ] I didn't forward hate speech. I screenshotted it and reported it to **NCIC (toll free / SMS 1547)**.
+- [ ] I checked election messages on [iebc.or.ke](https://www.iebc.or.ke) before I forwarded them.
+      ([Lesson 9](../lessons/09-spotting-fake-election-news.md))
 - [ ] I reported government vehicles or staff used for campaigning to **IEBC**.
 
 ## On election day: Tuesday, 10 August 2027
@@ -36,7 +38,7 @@ Print this, or screenshot it. Tick each box.
 - [ ] My employer knows I need reasonable time off to vote. (They must allow it, and can't cut my pay: Election
       Offences Act, s.18.)
 - [ ] My vote is **secret**. I didn't show or photograph my ballot.
-- [ ] I noted the result announced **at my polling station**. ([Lesson 4](../lessons/04-election-disputes.md))
+- [ ] I noted the result announced **at my polling station**, and looked for the copy put up for the public. ([Lesson 4](../lessons/04-election-disputes.md))
 
 ## After the result
 
