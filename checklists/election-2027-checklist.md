@@ -11,8 +11,11 @@ Print this, or screenshot it. Tick each box.
 - [ ] I checked my details at [verify.iebc.or.ke](https://verify.iebc.or.ke): my name, ID number and polling station
       are correct.
 - [ ] If I moved, I **transferred** my registration to where I live now.
-- [ ] I know the registration dates. (**Check [iebc.or.ke](https://www.iebc.or.ke).** This course doesn't print
-      dates it can't confirm.)
+- [ ] I know the registration dates. (IEBC's next big drive is scheduled for 11 January to 9 February 2027. **Check
+      [iebc.or.ke](https://www.iebc.or.ke)**, because dates can change.)
+- [ ] I have the ID or passport I registered with, and the passport won't expire before election day. If I lost it,
+      I've started replacing it. ([Lesson 10](../lessons/10-voting-in-special-situations.md))
+- [ ] If I need help to mark my ballot, I've chosen someone. ([Lesson 10](../lessons/10-voting-in-special-situations.md))
 - [ ] I helped at least one other person register or check their details.
 
 ## Before I choose who to vote for
@@ -33,7 +36,7 @@ Print this, or screenshot it. Tick each box.
 
 ## On election day: Tuesday, 10 August 2027
 
-- [ ] I carried my **original ID or passport**.
+- [ ] I carried the **original ID or passport I registered with**.
 - [ ] I know where my polling station is, and how I'll get there.
 - [ ] My employer knows I need reasonable time off to vote. (They must allow it, and can't cut my pay: Election
       Offences Act, s.18.)

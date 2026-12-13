@@ -49,14 +49,21 @@ From IEBC's website:
 up to one year in jail, or both.
 
 **When can you register?** The law requires **continuous** voter registration (Art 82(1)(c), 88(4)(a)), but IEBC
-also runs special drives with set dates. **For the dates before the 2027 election, check
-[iebc.or.ke](https://www.iebc.or.ke).** We don't print dates we can't confirm.
+also runs special drives with set dates. You can register now at your **IEBC constituency office**, Monday to Friday.
+In March and June 2026 IEBC said Huduma Centres would keep registering voters too, until it announces otherwise. Ask
+before you travel. The next big drive is scheduled for **11 January to 9 February 2027**
+([IEBC, November 2026](https://www.iebc.or.ke/news/?IEBC_Engages_Faith-Based_Organisations_and_IRCK_to_Strengthen_Electoral_Preparedness_Ahead_of_2027_General_Election)).
+**Dates can change, so check [iebc.or.ke](https://www.iebc.or.ke).**
 
 ## Moved since the last election? Transfer.
 
 IEBC's website: **"A person may transfer as a voter to another registration centre of his or her choice within the
 registration period."** So if you moved like Otieno did, transfer your registration to where you live now, before
-the registration period closes. Ask at your nearest IEBC constituency office.
+the registration period closes. Go to the IEBC constituency office **for the place you want to vote in**.
+
+Two rules to know: you must have **lived there for six months** before you apply (Elections (Registration of Voters)
+Regulations, reg. 13C), and you must apply **at least 90 days before the election** (Elections Act, s.7(1)). Don't wait
+for the last day.
 
 ## Check your details: do it now, and again before election day
 
@@ -108,8 +115,11 @@ The other five seats are simpler: whoever gets the most votes wins.
 
 ### What to bring
 
-Carry the **original ID or passport you registered with**. For anything else about the day (opening hours, what
-happens if your details don't show), **check [iebc.or.ke](https://www.iebc.or.ke) before the election**.
+Carry the **original ID or passport you registered with**. Voting runs from 6 a.m. to 5 p.m., and if you're in the
+queue before 5 p.m. you must be allowed to vote (Elections (General) Regulations, reg. 66).
+
+**Lost your ID? Need help to mark your ballot? Living abroad, or have a relative in prison?** See
+[Lesson 10](10-voting-in-special-situations.md).
 
 ---
 
@@ -147,7 +157,7 @@ Full details are in [WHERE-TO-GO.md](../WHERE-TO-GO.md).
 <summary>Answers</summary>
 
 1. Be an adult citizen, not declared of unsound mind, and not convicted of an election offence in the last five years.
-2. Transfer your registration to a centre in Eldoret during the registration period.
+2. Transfer your registration to Eldoret, at the IEBC constituency office there, at least 90 days before the election.
 3. [verify.iebc.or.ke](https://verify.iebc.or.ke).
 4. Six. The smallest seat is your ward's MCA.
 5. More than half of all votes, and at least 25% in more than half of the counties (Art 138(4)).

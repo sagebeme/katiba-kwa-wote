@@ -163,4 +163,4 @@ Full details are in [WHERE-TO-GO.md](../WHERE-TO-GO.md).
 
 </details>
 
-**Back to:** [the course map](../README.md)
+**Next:** [Lesson 10 · Lost ID, disability, abroad or in prison: how you can still vote](10-voting-in-special-situations.md)
