@@ -42,6 +42,7 @@ LESSON_ART = {
     "07": ("22_akinyi-stall", "A trader standing behind her market stall of tomatoes."),
     "08": ("06_courthouse", "The front of a courthouse with columns and wide steps."),
     "09": ("09_phone-forwarded", "A phone showing a message forwarded many times, with the words: Is this true? Check first."),
+    "10": ("05_fingerprint-and-id", "A finger held above a fingerprint reader, with an ID card beside it."),
 }
 
 NAV = [("Lessons", "index.html#lessons"), ("Where to go", "where-to-go.html"), ("Letters", "letters.html"),
@@ -194,7 +195,7 @@ def shell(page: str, title: str, description: str, main: str, current: str = "")
     <p class="colophon-mark"><a href="{rel(page, 'index.html')}">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked {CHECKED}; lesson 9 and the letters, 14 December 2026.</p>
+      and it takes no side in any election. Last checked {CHECKED}; lessons 9 and 10, the registration dates and the letters, 14 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="{REPO_URL}/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="{rel(page, 'assets/fonts/OFL.txt')}">SIL Open Font License</a>).</p>
@@ -380,7 +381,7 @@ def home(all_lessons: list[dict]) -> str:
 <section class="hero container">
   <div class="hero-text">
     <h1>Your Constitution, in plain words.</h1>
-    <p class="lede">Nine short lessons before Kenya votes on 10 August 2027.</p>
+    <p class="lede">Ten short lessons before Kenya votes on 10 August 2027.</p>
     <p class="hero-actions"><a class="button" href="{rel(page, all_lessons[0]['out'])}">Start lesson 1</a>
     <a class="quiet-link" href="#help">I need help right now</a></p>
   </div>
@@ -404,7 +405,7 @@ def home(all_lessons: list[dict]) -> str:
 </section>
 
 <section class="contents container" id="lessons" aria-labelledby="lessons-h">
-  <h2 id="lessons-h">Nine lessons, about ten minutes each.</h2>
+  <h2 id="lessons-h">Ten lessons, about ten minutes each.</h2>
   <ol class="rows">{rows}
   </ol>
 </section>
@@ -437,7 +438,7 @@ def home(all_lessons: list[dict]) -> str:
       <ul class="checked-list">
         <li>Each Article was checked against the official text on Kenya Law.</li>
         <li>Each phone number came from the office’s own website.</li>
-        <li>A date we couldn’t confirm isn’t printed: for registration dates, check iebc.or.ke.</li>
+        <li>Registration dates come from IEBC itself. They can change, so check iebc.or.ke.</li>
       </ul>
       <p class="checked-sw" lang="sw">Kila somo lina muhtasari kwa Kiswahili.</p>
     </div>
