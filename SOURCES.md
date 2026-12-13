@@ -1,7 +1,7 @@
 # Sources
 
 Every legal fact in this course was checked against the official text, not memory. This page says where each one
-comes from, so you can check it yourself. **Checked on Friday, 27 November 2026.**
+comes from, so you can check it yourself. **Checked on Friday, 27 November 2026** (Lesson 9: **Monday, 14 December 2026**).
 
 ## The Constitution
 
@@ -22,16 +22,18 @@ comes from, so you can check it yourself. **Checked on Friday, 27 November 2026.
 | [6 · Who does what](lessons/06-who-does-what.md) | 1(4), 6, 35, 95 to 98, 104, 115, 131, 142, 145, 152, 174, 177, 179 to 183, 185, 195, 196, 203(2)–(3), 209, 210, 212, 217, 229(8), 230, Fourth Schedule, First Schedule |
 | [7 · Participation and recall](lessons/07-public-participation-and-recall.md) | 1(1)–(2), 10(2)(a), 22, 35, 37, 104, 118, 119, 145, 174(c), 181, 196, 201(a), 258 |
 | [8 · Arrested or rights violated](lessons/08-arrested-or-rights-violated.md) | 22, 23, 25, 29, 31, 48, 49, 50, 51, 53(1)(f), 59(3) |
+| [9 · Spotting fake election news](lessons/09-spotting-fake-election-news.md) | 33(1)(a), 33(2), 33(3), 35(2), 86, 101(1) |
 | [Glossary](GLOSSARY.md) | also 2, 85, 89, 206, 226(5), 228, 255 |
 
 ## Acts of Parliament (read on Kenya Law)
 
 | Law | Sections used | Link |
 |---|---|---|
-| **Election Offences Act, 2016** (No. 37 of 2016) | s.5 (ballot offences), s.9 (bribery: KES 2m / 6 years), s.10 (undue influence), s.11 (violence), s.12 (security organs), s.14 (public resources), s.18 (time off to vote), s.20 (code of conduct), s.21 (DPP prosecutes), s.22 (within 12 months) | [kenyalaw.org/akn/ke/act/2016/37](https://kenyalaw.org/akn/ke/act/2016/37/eng@2022-12-31) |
+| **Election Offences Act, 2016** (No. 37 of 2016) | s.5 (ballot offences), s.9 (bribery: KES 2m / 6 years), s.10 (undue influence), s.11 (violence), s.12 (security organs), s.13(b) and (k) (false withdrawal; information meant to disrupt, frighten or unlawfully influence: KES 500,000 / 5 years), s.14 (public resources), s.18 (time off to vote), s.20 (code of conduct), s.21 (DPP prosecutes), s.22 (within 12 months) | [kenyalaw.org/akn/ke/act/2016/37](https://kenyalaw.org/akn/ke/act/2016/37/eng@2022-12-31) |
 | **Elections Act, 2011** (No. 24 of 2011) | ss.45–48 (recall of an MP), s.75 (county election petitions: Governor to the High Court, MCA to a Resident Magistrate's Court, 6 months), s.76 (file within 28 days, serve within 15) | [kenyalaw.org/akn/ke/act/2011/24](https://kenyalaw.org/akn/ke/act/2011/24/eng@2022-12-31) |
 | **County Governments Act, 2012** (No. 17 of 2012) | s.27–28 (recall of an MCA, as amended by Act No. 11 of 2020), s.33 (removal of a Governor), s.87 and s.91 (citizen participation) | [kenyalaw.org/akn/ke/act/2012/17](https://kenyalaw.org/akn/ke/act/2012/17/eng@2022-12-31) |
 | **National Cohesion and Integration Act, 2008** (No. 12 of 2008) | s.13 (hate speech: KES 1m / 3 years), s.62 (ethnic or racial contempt: KES 1m / 5 years) | [kenyalaw.org/akn/ke/act/2008/12](https://kenyalaw.org/akn/ke/act/2008/12/eng@2022-12-31) |
+| **Elections (General) Regulations, 2012** (Legal Notice 128 of 2012) | reg. 79(2) (Forms 34A to 39A), reg. 79(2A) (results announced, copied to agents and put up at the polling station; added by L.N. 72 of 2017) | [kenyalaw.org/akn/ke/act/ln/2012/128](https://kenyalaw.org/akn/ke/act/ln/2012/128/eng@2022-12-31) |
 
 ## Court decisions
 
@@ -42,6 +44,8 @@ comes from, so you can check it yourself. **Checked on Friday, 27 November 2026.
 | Willie Kimani murder trial, High Court, verdict 22 July 2022, sentences 3 February 2023 | Three police officers and an informer convicted; one officer acquitted | [Al Jazeera, 3 Feb 2023](https://www.aljazeera.com/news/2023/2/3/kenyan-policemen-sentenced-for-killing-of-human-rights-lawyer); [Nation timeline](https://nation.africa/kenya/news/willie-kimani-murder-a-timeline-3888308) |
 | Nyandarua traders' petition, High Court, May 2024 | Status quo order on licence and permit fees while the case was heard. Final outcome **yet to be confirmed** | [The Standard, 30 May 2024](https://standardmedia.co.ke/sports/amp/central/article/2001496205/www.digger.co.ke) |
 | MP Onesmus Gikaria's challenge to an IEBC fine, High Court, 8 October 2026 (as reported; we did not read the judgment) | Dismissed the MP's challenge to an IEBC fine of KES 2.5 million over remarks implying voter inducement | [The Standard](https://www.standardmedia.co.ke/national/article/2001552788/iebc-fines-nakuru-town-east-mp-sh25-m-over-voter-inducement-remarks); [Capital FM](https://capitalfm.africa/high-court-clears-way-for-sh2-5m-iebc-fine-against-gikaria/) |
+| *Bloggers Association of Kenya* appeal, Civil Appeal 197 of 2020, Court of Appeal, 6 March 2026 (as reported; we did not read the judgment) | Struck down sections 22 and 23 (false publications) of the Computer Misuse and Cybercrimes Act, 2018; upheld the rest, including s.27 | [Citizen Digital](https://www.citizen.digital/news/publishing-false-statements-is-not-a-crime-court-of-appeal-declares-n378602); [CPJ](https://cpj.org/2026/03/kenya-court-strikes-down-fake-news-sections-of-cyber-law-upholds-other-problematic-provisions/) |
+| *Speaker, National Assembly v Bloggers Association of Kenya & 6 others*, Supreme Court Application E011 of 2026, 17 July 2026 | Gave the Speaker seven days to file a notice of appeal, and records that the DPP has already appealed (Petition E008 of 2026). Final outcome **yet to be confirmed** | [Supreme Court ruling (PDF)](https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/07/The-Speaker-National-Assembly-v-The-Bloggers-Association-of-Kenya-BAKE-6-others-Application-E011-of-2026-Ruling-17th-July-2026.pdf) |
 
 ## Official bodies (contacts and procedures)
 
@@ -55,6 +59,7 @@ Every contact on [WHERE-TO-GO.md](WHERE-TO-GO.md) came from these pages:
 - Commission on Administrative Justice (Ombudsman): [ombudsman.go.ke](https://www.ombudsman.go.ke)
 - NGEC: [ngeckenya.org](https://www.ngeckenya.org)
 - National Legal Aid Service: [nlas.go.ke](https://nlas.go.ke)
+- PesaCheck (independent, not a government body): [pesacheck.org/contact-us](https://pesacheck.org/contact-us/)
 - Parliament: [parliament.go.ke](http://www.parliament.go.ke)
 
 ## Other reporting
@@ -62,6 +67,11 @@ Every contact on [WHERE-TO-GO.md](WHERE-TO-GO.md) came from these pages:
 - **2007–08 post-election violence (over 250,000 displaced):** IRIN (now The New Humanitarian), *Kenya's Post-Election
   Crisis*, January 2008, [youtube.com/watch?v=ZdaB4DYSoqY](https://www.youtube.com/watch?v=ZdaB4DYSoqY).
 - **Campaign spending limits for 2027 gazetted (August 2026):** [Citizen Digital](https://citizen.digital/article/ksh61b-for-presidency-ksh181m-for-nairobi-city-inside-iebcs-2027-campaign-spending-limits-n387990); [Capital FM](https://capitalfm.africa/iebc-gazettes-campaign-financing-rules-for-2027-election/).
+- **The forged "6,000 polling stations" notice (July 2022):** Michael Asiedu, The Conversation, 2 August 2026,
+  [Election misinformation spreads faster than facts can be checked](https://theconversation.com/election-misinformation-spreads-faster-than-facts-can-be-checked-3-insights-from-kenyas-experience-287529).
+- **The fake CNN and BBC videos (July 2017):** [Africanews, 29 July 2017](https://www.africanews.com/2017/07/29/fake-news-imitating-foreign-media-reports-hit-kenya-elections/);
+  [CNN, 31 July 2017](https://amp.cnn.com/cnn/2017/07/31/africa/kenya-election-fake-news).
+- **The "Paul Mwangi signed Form 34C" story (August 2022):** [The Star, 18 August 2022](https://www.the-star.co.ke/news/2022-08-18-false-railas-lawyer-paul-mwangi-did-not-sign-form-34c), produced with PesaCheck.
 
 ## Where the stories come from
 
@@ -76,6 +86,8 @@ made-up characters from that series. Every fact taken from those materials was r
 - **An SMS code for checking voter registration:** we found none on IEBC's website, so the course leaves it out.
 - **The police emergency number:** the National Police Service website didn't load (a certificate error), so we left
   the number out.
+- **Whether the Supreme Court will bring back the 2018 "false news" crimes:** the appeals were filed in 2026 and we
+  found no final ruling by 14 December 2026.
 - **Voter registration dates for 2027:** the IEBC pages we read don't give them. Check iebc.or.ke.
 - **Whether any MP or MCA recall has ever been completed:** we found none, so it stays yet to be confirmed.
 - **Whether Parliament replaced the MP recall rules struck down in 2017:** we couldn't find that it did. Ask IEBC.

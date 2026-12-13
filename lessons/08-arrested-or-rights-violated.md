@@ -162,4 +162,4 @@ Full details are in [WHERE-TO-GO.md](../WHERE-TO-GO.md).
 
 </details>
 
-**Back to:** [the course map](../README.md)
+**Next:** [Lesson 9 · Is this message true? Spotting fake election news](09-spotting-fake-election-news.md)

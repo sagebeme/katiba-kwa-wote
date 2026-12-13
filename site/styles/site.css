@@ -2,7 +2,7 @@
  * paper: oklch(21.9% 0.008 85) umber, with reading sheets at oklch(92% 0.026 87) · accent: oklch(70.8% 0.122 85) ochre · display: Noto Serif Display · body: Noto Serif · hero: headline, one sentence and the start action beside the series' roadside illustration · nav: wordmark and four plain links, no button · footer: the wordmark returns large over two notes and three links · imagery: the author's own series illustrations · signature: the "what's happening to you?" finder, each answer carrying its Article and the number to call
  * axes: dark/roman-serif/warm · posture: committed (the series palette) · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · sweep: sloplint static 0 FAIL 0 WARN · render tier and finish review not run (no headless renderer installed); checked by hand in a browser at 1440, 768 and 375 */
-/* Hallmark · dismissed 58 · the static count adds all six finder answers, which show one at a time once the script runs; the home page reads about 430 words */
+/* Hallmark · dismissed 58 · the static count adds all seven finder answers, which show one at a time once the script runs; the home page reads about 430 words */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: E, long lesson pages strain the 80-word screen; they are a Long Document shape and the home page keeps the budget */
 @import url("./tokens.css");
 @import url("./base.css");
