@@ -1,7 +1,7 @@
 # Where to go: who to call, and for what
 
 Every number and address on this page was copied from that office's own website on **Friday, 27 November 2026**
-(PesaCheck: **Monday, 14 December 2026**).
+(PesaCheck and the National Registration Bureau: **Monday, 14 December 2026**).
 Numbers change. Before you rely on one, open the website next to it and check.
 
 > **Rule for this course:** a phone number appears in a lesson only if it is on this page first.
@@ -18,6 +18,7 @@ Numbers change. Before you rely on one, open the website next to it and check.
 | I want to... | Go to | How |
 |---|---|---|
 | Register to vote, check my registration, or find my polling station | **IEBC** | Check online: [verify.iebc.or.ke](https://verify.iebc.or.ke) · Call (020) 2877000 |
+| Replace a lost ID | **National Registration Bureau**, or a Huduma Centre | 0800 230 007 · customercare@identity.go.ke |
 | Report someone buying votes, or a candidate using government cars | **IEBC** (election rules) and the **police** (crime) | IEBC: (020) 2877000, info@iebc.or.ke |
 | Report hate speech or a leader stirring up hatred between communities | **NCIC** | Toll free **1547** · SMS **1547** |
 | Report corruption by a public officer | **EACC** | Toll free **1551** · report@integrity.go.ke |
@@ -49,6 +50,16 @@ Numbers change. Before you rely on one, open the website next to it and check.
 - **Complaint forms:** [iebc.or.ke/resources/?Complaint_Forms](https://www.iebc.or.ke/resources/?Complaint_Forms)
 - **Note:** we did **not** find an SMS number for checking your registration on IEBC's own website. Some people
   remember one from past elections. Check iebc.or.ke before using any SMS code.
+
+### NRB: National Registration Bureau
+
+- **What it does:** registers citizens aged 18 and over, and issues and replaces national ID cards.
+- **Website:** [usajili.go.ke/nrb](https://usajili.go.ke/nrb)
+- **To replace a lost ID:** bring a police abstract or a letter from an administrator, and go in person. The website
+  lists a fee of KES 1,050, paid through eCitizen. Ask if it's still charged before you pay.
+- **Phone:** 0800 230 007
+- **Email:** customercare@identity.go.ke
+- **Head office:** NSSF Building, Block B, 8th floor, Bishops Road, Nairobi. P.O. Box 57007-00200.
 
 ### NCIC: National Cohesion and Integration Commission
 

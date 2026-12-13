@@ -28,6 +28,7 @@ Read the lessons in order, or jump to the one you need today. Each takes about 1
 | 7 | [Having your say, and recalling leaders](lessons/07-public-participation-and-recall.md) | Public participation, petitions, information, and recall | 1, 35, 104, 118, 119, 196 |
 | 8 | [If you're arrested, or your rights are violated](lessons/08-arrested-or-rights-violated.md) | The 24-hour rule, a fair trial, habeas corpus, and where to complain | 22, 23, 25, 49 to 51 |
 | 9 | [Is this message true? Spotting fake election news](lessons/09-spotting-fake-election-news.md) | The two-minute check, where real results are posted, and what the law says about false news | 33, 35, 86 |
+| 10 | [Lost ID, disability, abroad or in prison: how you can still vote](lessons/10-voting-in-special-situations.md) | What to do if your way to the ballot box isn't the usual one, and IEBC's dates | 38, 54, 82, 83 |
 
 ### Also in this course
 
@@ -46,14 +47,14 @@ Read the lessons in order, or jump to the one you need today. Each takes about 1
   [Kenya Law](https://kenyalaw.org). Article and section numbers are given so you can check them too.
 - **Every phone number** was copied from that office's own website, and all of them live in one place,
   [WHERE-TO-GO.md](WHERE-TO-GO.md).
-- **Dates we couldn't confirm aren't printed.** For voter registration dates, the course says "check
-  [iebc.or.ke](https://www.iebc.or.ke)".
+- **Dates we couldn't confirm aren't printed.** Voter registration dates come from IEBC's own statements and plan, and
+  the course always adds "check [iebc.or.ke](https://www.iebc.or.ke)", because plans change.
 - **Real events are labelled.** *Confirmed* means a court ruling, an official record or several reliable reports
   agree. *Yet to be confirmed* comes with the date we last checked.
 - **Otieno and Akinyi are made up.** They stand in for you and your neighbours. Every example with numbers says so
   when the numbers are made up.
 
-Last checked: **Friday, 27 November 2026** (Lesson 9 and the letters: **Monday, 14 December 2026**).
+Last checked: **Friday, 27 November 2026** (Lessons 9 and 10, the registration dates and the letters: **Monday, 14 December 2026**).
 
 > **Please note:** this course explains the law in everyday language. It is **not legal advice**. For your own case,
 > speak to an advocate, or contact the **National Legal Aid Service** (toll free 0800 720 640). The course takes **no

@@ -1,7 +1,7 @@
 # Sources
 
 Every legal fact in this course was checked against the official text, not memory. This page says where each one
-comes from, so you can check it yourself. **Checked on Friday, 27 November 2026** (Lesson 9 and the letters: **Monday, 14 December 2026**).
+comes from, so you can check it yourself. **Checked on Friday, 27 November 2026** (Lessons 9 and 10, the registration dates and the letters: **Monday, 14 December 2026**).
 
 ## The Constitution
 
@@ -23,6 +23,7 @@ comes from, so you can check it yourself. **Checked on Friday, 27 November 2026*
 | [7 · Participation and recall](lessons/07-public-participation-and-recall.md) | 1(1)–(2), 10(2)(a), 22, 35, 37, 104, 118, 119, 145, 174(c), 181, 196, 201(a), 258 |
 | [8 · Arrested or rights violated](lessons/08-arrested-or-rights-violated.md) | 22, 23, 25, 29, 31, 48, 49, 50, 51, 53(1)(f), 59(3) |
 | [9 · Spotting fake election news](lessons/09-spotting-fake-election-news.md) | 33(1)(a), 33(2), 33(3), 35(2), 86, 101(1) |
+| [10 · Voting in special situations](lessons/10-voting-in-special-situations.md) | 38(3), 54, 82(1)(e), 82(2)(c), 83(1)(c), 83(3) |
 | [Glossary](GLOSSARY.md) | also 2, 85, 89, 206, 226(5), 228, 255 |
 
 ## Acts of Parliament (read on Kenya Law)
@@ -30,10 +31,12 @@ comes from, so you can check it yourself. **Checked on Friday, 27 November 2026*
 | Law | Sections used | Link |
 |---|---|---|
 | **Election Offences Act, 2016** (No. 37 of 2016) | s.5 (ballot offences), s.9 (bribery: KES 2m / 6 years), s.10 (undue influence), s.11 (violence), s.12 (security organs), s.13(b) and (k) (false withdrawal; information meant to disrupt, frighten or unlawfully influence: KES 500,000 / 5 years), s.14 (public resources), s.18 (time off to vote), s.20 (code of conduct), s.21 (DPP prosecutes), s.22 (within 12 months) | [kenyalaw.org/akn/ke/act/2016/37](https://kenyalaw.org/akn/ke/act/2016/37/eng@2022-12-31) |
-| **Elections Act, 2011** (No. 24 of 2011) | ss.45–48 (recall of an MP), s.75 (county election petitions: Governor to the High Court, MCA to a Resident Magistrate's Court, 6 months), s.76 (file within 28 days, serve within 15) | [kenyalaw.org/akn/ke/act/2011/24](https://kenyalaw.org/akn/ke/act/2011/24/eng@2022-12-31) |
+| **Elections Act, 2011** (No. 24 of 2011) | s.2 (which documents count), s.5 (when registration stops), s.7 (transfer, 90 days), s.10 (same document you registered with), s.104 (voters with special needs), ss.45–48 (recall of an MP), s.75 (county election petitions: Governor to the High Court, MCA to a Resident Magistrate's Court, 6 months), s.76 (file within 28 days, serve within 15) | [kenyalaw.org/akn/ke/act/2011/24](https://kenyalaw.org/akn/ke/act/2011/24/eng@2022-12-31) |
 | **County Governments Act, 2012** (No. 17 of 2012) | s.15 (petitions to the county assembly), s.27–28 (recall of an MCA, as amended by Act No. 11 of 2020), s.33 (removal of a Governor), s.87 and s.91 (citizen participation) | [kenyalaw.org/akn/ke/act/2012/17](https://kenyalaw.org/akn/ke/act/2012/17/eng@2022-12-31) |
 | **National Cohesion and Integration Act, 2008** (No. 12 of 2008) | s.13 (hate speech: KES 1m / 3 years), s.62 (ethnic or racial contempt: KES 1m / 5 years) | [kenyalaw.org/akn/ke/act/2008/12](https://kenyalaw.org/akn/ke/act/2008/12/eng@2022-12-31) |
-| **Elections (General) Regulations, 2012** (Legal Notice 128 of 2012) | reg. 79(2) (Forms 34A to 39A), reg. 79(2A) (results announced, copied to agents and put up at the polling station; added by L.N. 72 of 2017) | [kenyalaw.org/akn/ke/act/ln/2012/128](https://kenyalaw.org/akn/ke/act/ln/2012/128/eng@2022-12-31) |
+| **Elections (General) Regulations, 2012** (Legal Notice 128 of 2012) | reg. 66 (voting hours and the queue), reg. 69 (identifying voters, Form 32A), reg. 72 (assisted voters), reg. 90 (special voting), reg. 79(2) (Forms 34A to 39A), reg. 79(2A) (results announced, copied to agents and put up at the polling station; added by L.N. 72 of 2017) | [kenyalaw.org/akn/ke/act/ln/2012/128](https://kenyalaw.org/akn/ke/act/ln/2012/128/eng@2022-12-31) |
+| **Elections (Registration of Voters) Regulations, 2012** (Legal Notice 126 of 2012) | reg. 13C (transfer, six months), regs. 34 to 39 (citizens abroad), regs. 39A to 39E (prisoners; added by L.N. 73 of 2017) | [kenyalaw.org/akn/ke/act/ln/2012/126](https://kenyalaw.org/akn/ke/act/ln/2012/126/eng@2022-12-31) |
+| **Prisons Act** (Cap. 90) | s.2 ("prisoner", whether convicted or not) | [kenyalaw.org/akn/ke/act/1962/49](https://kenyalaw.org/akn/ke/act/1962/49/eng@2022-12-31) |
 | **Access to Information Act, 2016** (No. 31 of 2016) | s.4(2) (your reason doesn't matter), s.8 (how to ask), s.9 (21 days, 48 hours, silence is refusal), s.10 (transfer), s.12 (fees), s.14 (review within 30 days) | [kenyalaw.org/akn/ke/act/2016/31](https://kenyalaw.org/akn/ke/act/2016/31/eng@2022-12-31) |
 | **Access to Information (General) Regulations, 2023** (Legal Notice 161 of 2023) | reg. 13 and Form ATI 1 (request), reg. 24 and Form ATI 6 (review) | [ombudsman.go.ke (PDF)](https://www.ombudsman.go.ke/sites/default/files/2024-05/THE%20ACCESS%20TO%20INFORMATION%20%28GENERAL%29%20REGULATIONS%2C%202023.pdf) |
 | **Petition to County Assemblies (Procedure) Act, 2020** (No. 15 of 2020) | s.3 (form), s.4 (presenting it), s.5 (what happens next), s.6 (public register), Schedule (the form itself) | [kenyalaw.org/akn/ke/act/2020/15](https://kenyalaw.org/akn/ke/act/2020/15/eng@2022-12-31) |
@@ -57,6 +60,10 @@ comes from, so you can check it yourself. **Checked on Friday, 27 November 2026*
 Every contact on [WHERE-TO-GO.md](WHERE-TO-GO.md) came from these pages:
 
 - IEBC: [iebc.or.ke](https://www.iebc.or.ke), [how to register](https://www.iebc.or.ke/registration/?how), [verify.iebc.or.ke](https://verify.iebc.or.ke), election date from the home-page countdown ("10th August 2027 General Election")
+- IEBC registration dates: [statement on the drive of 11 January to 9 February 2027](https://www.iebc.or.ke/news/?IEBC_Engages_Faith-Based_Organisations_and_IRCK_to_Strengthen_Electoral_Preparedness_Ahead_of_2027_General_Election); [Election Operation Plan 2025 to 2027 (PDF)](https://www.iebc.or.ke/uploads/resources/tpFfOlBLRh.pdf), items 4.11, 4.18 and 4.21; gazette notices of [27 March 2026](https://www.iebc.or.ke/uploads/resources/e7qk2EzbkX.pdf) and [23 June 2026](https://www.iebc.or.ke/uploads/resources/wbNRjLqxpn.pdf) (offices, hours, Huduma Centres, separate notice for prisoners and citizens abroad)
+- IEBC on documents: [press release, 12 February 2017 (PDF)](https://www.iebc.or.ke/uploads/resources/Cy41xEzeri.pdf) (waiting cards, expired passports)
+- IEBC on voters abroad and in prison: [presentation by the Chairperson (PDF)](https://www.iebc.or.ke/uploads/resources/FUhq1CapKw.pdf) (registration abroad planned for January 2027, subject to budget); [registration of prisoners, 2017](https://www.iebc.or.ke/registration/?prisoners)
+- National Registration Bureau: [usajili.go.ke/nrb](https://usajili.go.ke/nrb), [nrb.ecitizen.go.ke](https://nrb.ecitizen.go.ke)
 - NCIC: [cohesion.go.ke](https://cohesion.go.ke)
 - EACC: [eacc.go.ke/en/default/contact-us/](https://eacc.go.ke/en/default/contact-us/)
 - IPOA: [ipoa.go.ke](https://www.ipoa.go.ke), [questions and answers](https://www.ipoa.go.ke/ipoa/faqs), [complaint form, IPOA Form 3 (PDF)](https://www.ipoa.go.ke/frontAssets/forms/COMPLAINT%20FORM.pdf)
@@ -72,6 +79,12 @@ Every contact on [WHERE-TO-GO.md](WHERE-TO-GO.md) came from these pages:
 - **2007–08 post-election violence (over 250,000 displaced):** IRIN (now The New Humanitarian), *Kenya's Post-Election
   Crisis*, January 2008, [youtube.com/watch?v=ZdaB4DYSoqY](https://www.youtube.com/watch?v=ZdaB4DYSoqY).
 - **Campaign spending limits for 2027 gazetted (August 2026):** [Citizen Digital](https://citizen.digital/article/ksh61b-for-presidency-ksh181m-for-nairobi-city-inside-iebcs-2027-campaign-spending-limits-n387990); [Capital FM](https://capitalfm.africa/iebc-gazettes-campaign-financing-rules-for-2027-election/).
+- **Voting abroad, 12 countries to a proposed 26:** [The Star, 28 September 2026](https://www.the-star.co.ke/news/2026-09-28-iebc-mulls-expanding-diaspora-polling-centres-to-26).
+  **Passport rule and open court case:** [HapaKenya, 24 November 2026](https://hapakenya.com/2026/11/24/what-the-law-actually-says-about-kenyan-diaspora-voting-ahead-of-2027/).
+- **ID replacement fee dropped until 30 October 2026:** [The Star, 2 May 2026](https://www.the-star.co.ke/news/2026-05-02-state-extends-id-fee-waiver-by-6-months).
+- **Help first in the queue:** [Kenya News Agency, April 2026](https://www.kenyanews.go.ke/iebc-engages-pwds-on-accessible-voter-registration-ahead-of-2027-polls/)
+  and [an earlier report](https://www.kenyanews.go.ke/iebc-to-prioritise-special-groups/).
+- **No braille ballot papers in 2022:** [The Star, 16 July 2022](https://www.the-star.co.ke/news/2022-07-16-no-ballot-papers-will-be-printed-in-braille-chebukati/).
 - **The forged "6,000 polling stations" notice (July 2022):** Michael Asiedu, The Conversation, 2 August 2026,
   [Election misinformation spreads faster than facts can be checked](https://theconversation.com/election-misinformation-spreads-faster-than-facts-can-be-checked-3-insights-from-kenyas-experience-287529).
 - **The fake CNN and BBC videos (July 2017):** [Africanews, 29 July 2017](https://www.africanews.com/2017/07/29/fake-news-imitating-foreign-media-reports-hit-kenya-elections/);
@@ -93,7 +106,11 @@ made-up characters from that series. Every fact taken from those materials was r
   the number out.
 - **Whether the Supreme Court will bring back the 2018 "false news" crimes:** the appeals were filed in 2026 and we
   found no final ruling by 14 December 2026.
-- **Voter registration dates for 2027:** the IEBC pages we read don't give them. Check iebc.or.ke.
+- **The gazette notice for the January 2027 registration drive:** IEBC has announced the dates, but we didn't find the
+  notice itself. Check iebc.or.ke.
+- **Registration dates and places for prisoners and for Kenyans abroad in 2027:** no notice found by 14 December 2026.
+- **Voting from hospital or home in 2027:** the law allows it, but we found no arrangement announced.
+- **Whether replacing a lost ID is free after 30 October 2026:** we found no notice extending the free period.
 - **Whether any MP or MCA recall has ever been completed:** we found none, so it stays yet to be confirmed.
 - **Whether Parliament replaced the MP recall rules struck down in 2017:** we couldn't find that it did. Ask IEBC.
 - **The final outcome of the Nyandarua fees case:** we haven't found the final ruling.
