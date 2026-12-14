@@ -40,6 +40,7 @@ Numbers change. Before you rely on one, open the website next to it and check.
   electoral code of conduct, and does voter education (Constitution, Art 88(4)).
 - **Website:** [iebc.or.ke](https://www.iebc.or.ke)
 - **Check your registration:** [verify.iebc.or.ke](https://verify.iebc.or.ke). You type your ID or passport number and your year of birth.
+- **See results forms:** [forms.iebc.or.ke](https://forms.iebc.or.ke). It has the forms from recent by-elections.
 - **Official social media:** [@IEBCKenya on X](https://x.com/iebckenya) and [Facebook](https://www.facebook.com/IEBCKenya/), as linked from its website
 - **Jobs:** [jobs.iebc.or.ke](https://jobs.iebc.or.ke)
 - **Phone:** (254) 020 2877000

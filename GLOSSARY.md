@@ -30,7 +30,8 @@ Words in the order of the alphabet. The Kiswahili word is in brackets where ther
 | **Electorate** | All the registered voters in an area. | |
 | **Equitable share** | The fair share of national money that goes to the counties: at least 15%. | Art 203 |
 | **Fact-checker** | Someone whose job is to find out whether a claim, photo or video is true, and to publish the answer with proof. | Lesson 9 |
-| **Form 34A** | The paper showing the presidential result at one polling station. A copy must be put up there for the public. Forms 35A to 39A do the same for the other five seats. | Lesson 9 |
+| **Form 34A** | The paper showing the presidential result at one polling station. A copy must be put up there for the public. Forms 35A to 39A do the same for the other five seats. | Lessons 9, 11 |
+| **Form 34B / 34C** | Form 34B lists the presidential result from every polling station in one constituency. Form 34C is the national total. | Lesson 11 |
 | **Habeas corpus** | A court order to the people holding someone: bring that person before the court. Can never be limited. | Art 25(d), 51(2) |
 | **Hate speech** (matamshi ya chuki) | Words meant to stir up hatred against people because of their ethnicity, race or another ground. Not protected by free speech. | Art 33(2); Lesson 3 |
 | **Impeachment** | Removing a President or Governor from office through a vote by elected representatives. | Art 145, 181 |

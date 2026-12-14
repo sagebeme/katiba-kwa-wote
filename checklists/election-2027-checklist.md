@@ -41,10 +41,12 @@ Print this, or screenshot it. Tick each box.
 - [ ] My employer knows I need reasonable time off to vote. (They must allow it, and can't cut my pay: Election
       Offences Act, s.18.)
 - [ ] My vote is **secret**. I didn't show or photograph my ballot.
-- [ ] I noted the result announced **at my polling station**, and looked for the copy put up for the public. ([Lesson 4](../lessons/04-election-disputes.md))
+- [ ] I noted the result announced **at my polling station**, and looked for the copy put up for the public. ([Lesson 11](../lessons/11-follow-the-count.md))
+- [ ] I wrote down the station's name and code, each candidate's votes, the total valid votes and the rejected ballots.
 
 ## After the result
 
+- [ ] I compared my notes with the form on IEBC's website. ([Lesson 11](../lessons/11-follow-the-count.md))
 - [ ] I waited for IEBC's official declaration, not WhatsApp results.
 - [ ] If there's a dispute, I remember it goes to **court**: 7 days to file for the presidency, 28 days for the
       other seats.

@@ -78,7 +78,8 @@ polling station must (regulation 79(2A)):
 
 For the President, that paper is **Form 34A**. The other five seats use Forms **35A to 39A**.
 
-So if someone sends you "the results from your polling station", compare them with the form on the door. And remember:
+So if someone sends you "the results from your polling station", compare them with the form on the door.
+[Lesson 11](11-follow-the-count.md) shows how to read it, line by line. And remember:
 
 - **One station is not the country.** A true result from one place can still be used to tell a false story.
 - **Early totals are not final.** Wait for IEBC's declaration.
