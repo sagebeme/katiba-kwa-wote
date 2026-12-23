@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
   --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
   --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
@@ -24,4 +25,18 @@
   --font-display: "Noto Serif Display", ui-serif, Georgia, serif; --font-body: "Noto Serif", ui-serif, Georgia, serif; --font-outlier: var(--font-body);
   --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
   --tracking-display: -0.02em;
+}
+/* Evening: the same blue and yellow after sunset. Only on screens, so letters still print dark on white. */
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-paper: oklch(25% 0.045 235); --color-paper-2: oklch(20.5% 0.04 235); --color-paper-3: oklch(30% 0.05 232);
+    --color-ink: oklch(95% 0.015 88); --color-ink-2: oklch(88% 0.02 88); --color-muted: oklch(77% 0.025 225);
+    --color-rule: oklch(40% 0.045 232);
+    --color-accent: oklch(86% 0.11 87); --color-accent-ink: oklch(25% 0.045 235); --color-focus: oklch(86% 0.11 87);
+    --color-sheet: oklch(29% 0.047 234); --color-sheet-2: oklch(35.5% 0.055 231); --color-sheet-ink: oklch(95% 0.015 88);
+    --color-sheet-muted: oklch(80% 0.025 225); --color-sheet-rule: oklch(44% 0.045 232); --color-sheet-accent: oklch(86% 0.11 87);
+    --color-sunrise: oklch(39% 0.075 225); --color-sunrise-rule: oklch(53% 0.07 225);
+    --color-foot: oklch(18.5% 0.035 235);
+  }
 }

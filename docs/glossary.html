@@ -6,6 +6,30 @@
 <title>Glossary: the words, in plain language | Katiba kwa Wote</title>
 <meta name="description" content="Glossary: the words, in plain language: part of a plain-language course on the Constitution of Kenya.">
 <link rel="preload" href="assets/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(() => {
+  const root = document.documentElement, system = matchMedia("(prefers-color-scheme: dark)");
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch { /* storage blocked: follow the device */ }
+  const show = () => {
+    root.dataset.theme = saved || (system.matches ? "dark" : "light");
+    const button = document.querySelector(".theme");
+    if (button) button.textContent = root.dataset.theme === "dark" ? "Light mode" : "Dark mode";
+  };
+  show();
+  system.addEventListener("change", show);
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.querySelector(".theme");
+    button.parentElement.hidden = false;
+    button.addEventListener("click", () => {
+      saved = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", saved); } catch { /* it still changes on this page */ }
+      show();
+    });
+    show();
+  });
+})();
+</script>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -13,7 +37,7 @@
 <header class="masthead">
   <nav class="container nav" aria-label="Main">
     <a class="wordmark" href="index.html">Katiba kwa Wote</a>
-    <ul><li><a href="index.html#lessons">Lessons</a></li><li><a href="where-to-go.html">Where to go</a></li><li><a href="letters.html">Letters</a></li><li><a href="glossary.html" aria-current=page>Glossary</a></li><li><a href="checklist.html">Checklist</a></li></ul>
+    <ul><li><a href="index.html#lessons">Lessons</a></li><li><a href="where-to-go.html">Where to go</a></li><li><a href="letters.html">Letters</a></li><li><a href="glossary.html" aria-current=page>Glossary</a></li><li><a href="checklist.html">Checklist</a></li><li hidden><button type="button" class="theme">Dark mode</button></li></ul>
   </nav>
 </header>
 <main id="main">
