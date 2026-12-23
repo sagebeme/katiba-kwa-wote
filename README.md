@@ -55,7 +55,8 @@ Read the lessons in order, or jump to the one you need today. Each takes about 1
 - **Otieno and Akinyi are made up.** They stand in for you and your neighbours. Every example with numbers says so
   when the numbers are made up.
 
-Last checked: **Friday, 27 November 2026** (Lessons 9 to 11, the registration dates and the letters: **Monday, 14 December 2026**).
+Last checked: **Friday, 27 November 2026** (Lessons 9 to 11, the registration dates and the letters: **Monday, 14 December 2026**; the
+recall Bill and late changes to Bills in Lesson 7, and when registration stops: **Wednesday, 23 December 2026**).
 
 > **Please note:** this course explains the law in everyday language. It is **not legal advice**. For your own case,
 > speak to an advocate, or contact the **National Legal Aid Service** (toll free 0800 720 640). The course takes **no

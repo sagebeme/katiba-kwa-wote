@@ -6,6 +6,30 @@
 <title>Registering and voting | Katiba kwa Wote</title>
 <meta name="description" content="Lesson 2 of a plain-language course on the Constitution of Kenya: Registering and voting.">
 <link rel="preload" href="../assets/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(() => {
+  const root = document.documentElement, system = matchMedia("(prefers-color-scheme: dark)");
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch { /* storage blocked: follow the device */ }
+  const show = () => {
+    root.dataset.theme = saved || (system.matches ? "dark" : "light");
+    const button = document.querySelector(".theme");
+    if (button) button.textContent = root.dataset.theme === "dark" ? "Light mode" : "Dark mode";
+  };
+  show();
+  system.addEventListener("change", show);
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.querySelector(".theme");
+    button.parentElement.hidden = false;
+    button.addEventListener("click", () => {
+      saved = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", saved); } catch { /* it still changes on this page */ }
+      show();
+    });
+    show();
+  });
+})();
+</script>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
@@ -13,7 +37,7 @@
 <header class="masthead">
   <nav class="container nav" aria-label="Main">
     <a class="wordmark" href="../index.html">Katiba kwa Wote</a>
-    <ul><li><a href="../index.html#lessons">Lessons</a></li><li><a href="../where-to-go.html">Where to go</a></li><li><a href="../letters.html">Letters</a></li><li><a href="../glossary.html">Glossary</a></li><li><a href="../checklist.html">Checklist</a></li></ul>
+    <ul><li><a href="../index.html#lessons">Lessons</a></li><li><a href="../where-to-go.html">Where to go</a></li><li><a href="../letters.html">Letters</a></li><li><a href="../glossary.html">Glossary</a></li><li><a href="../checklist.html">Checklist</a></li><li hidden><button type="button" class="theme">Dark mode</button></li></ul>
   </nav>
 </header>
 <main id="main">
@@ -68,6 +92,10 @@ In March and June 2026 IEBC said Huduma Centres would keep registering voters to
 before you travel. The next big drive is scheduled for <strong>11 January to 9 February 2027</strong>
 (<a href="https://www.iebc.or.ke/news/?IEBC_Engages_Faith-Based_Organisations_and_IRCK_to_Strengthen_Electoral_Preparedness_Ahead_of_2027_General_Election" rel="noopener">IEBC, November 2026</a>).
 <strong>Dates can change, so check <a href="https://www.iebc.or.ke" rel="noopener">iebc.or.ke</a>.</strong></p>
+<p><strong>When does registration stop?</strong> The law closes it for the <strong>60 days before a general election</strong>
+(<a href="https://kenyalaw.org/akn/ke/act/2011/24/eng@2022-12-31" rel="noopener">Elections Act, s.5(1)(a)</a>). It also stops during a by-election and before a
+referendum. So if you turn 18 or get your ID in 2027, don&rsquo;t wait until voting is near. For the exact closing date,
+check <a href="https://www.iebc.or.ke" rel="noopener">iebc.or.ke</a>.</p>
 <h2 id="moved-since-the-last-election-transfer">Moved since the last election? Transfer.</h2>
 <p>IEBC&rsquo;s website: <strong>&ldquo;A person may transfer as a voter to another registration centre of his or her choice within the
 registration period.&rdquo;</strong> So if you moved like Otieno did, transfer your registration to where you live now, before
@@ -155,7 +183,7 @@ queue before 5 p.m. you must be allowed to vote (Elections (General) Regulations
 <ul>
 <li><strong>Check your registration today</strong> at <a href="https://verify.iebc.or.ke" rel="noopener">verify.iebc.or.ke</a>.</li>
 <li><strong>Moved? Transfer</strong> your registration during the registration period.</li>
-<li><strong>Not registered yet?</strong> Take your original ID to an IEBC registration centre.</li>
+<li><strong>Not registered yet?</strong> Take your original ID to an IEBC registration centre, well before the 60-day cut-off.</li>
 <li><strong>Help one person</strong> who isn&rsquo;t registered: an older relative, a first-time voter, a neighbour with a disability.</li>
 <li><strong>Know your polling station</strong> well before 10 August 2027.</li>
 <li><strong>Stay in the queue.</strong> If you&rsquo;re in line and something goes wrong, ask for the presiding officer, calmly.</li>
@@ -217,7 +245,7 @@ queue before 5 p.m. you must be allowed to vote (Elections (General) Regulations
     <p class="colophon-mark"><a href="../index.html">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked 27 November 2026; lessons 9 to 11, the registration dates and the letters, 14 December 2026.</p>
+      and it takes no side in any election. Last checked 27 November 2026; lessons 9 to 11, the registration dates and the letters, 14 December 2026; the recall Bill, 23 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="https://github.com/sagebeme/katiba-kwa-wote/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="../assets/fonts/OFL.txt">SIL Open Font License</a>).</p>

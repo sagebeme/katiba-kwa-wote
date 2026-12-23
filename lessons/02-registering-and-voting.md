@@ -55,6 +55,11 @@ before you travel. The next big drive is scheduled for **11 January to 9 Februar
 ([IEBC, November 2026](https://www.iebc.or.ke/news/?IEBC_Engages_Faith-Based_Organisations_and_IRCK_to_Strengthen_Electoral_Preparedness_Ahead_of_2027_General_Election)).
 **Dates can change, so check [iebc.or.ke](https://www.iebc.or.ke).**
 
+**When does registration stop?** The law closes it for the **60 days before a general election**
+([Elections Act, s.5(1)(a)](https://kenyalaw.org/akn/ke/act/2011/24/eng@2022-12-31)). It also stops during a by-election and before a
+referendum. So if you turn 18 or get your ID in 2027, don't wait until voting is near. For the exact closing date,
+check [iebc.or.ke](https://www.iebc.or.ke).
+
 ## Moved since the last election? Transfer.
 
 IEBC's website: **"A person may transfer as a voter to another registration centre of his or her choice within the
@@ -127,7 +132,7 @@ queue before 5 p.m. you must be allowed to vote (Elections (General) Regulations
 
 - **Check your registration today** at [verify.iebc.or.ke](https://verify.iebc.or.ke).
 - **Moved? Transfer** your registration during the registration period.
-- **Not registered yet?** Take your original ID to an IEBC registration centre.
+- **Not registered yet?** Take your original ID to an IEBC registration centre, well before the 60-day cut-off.
 - **Help one person** who isn't registered: an older relative, a first-time voter, a neighbour with a disability.
 - **Know your polling station** well before 10 August 2027.
 - **Stay in the queue.** If you're in line and something goes wrong, ask for the presiding officer, calmly.

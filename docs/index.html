@@ -6,6 +6,30 @@
 <title>Katiba kwa Wote: the Constitution of Kenya in plain words</title>
 <meta name="description" content="A free, plain-language course on the Constitution of Kenya, 2010, for ordinary Kenyans before the 2027 general election: your rights, voting, election offences, leaders and what to do if arrested.">
 <link rel="preload" href="assets/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(() => {
+  const root = document.documentElement, system = matchMedia("(prefers-color-scheme: dark)");
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch { /* storage blocked: follow the device */ }
+  const show = () => {
+    root.dataset.theme = saved || (system.matches ? "dark" : "light");
+    const button = document.querySelector(".theme");
+    if (button) button.textContent = root.dataset.theme === "dark" ? "Light mode" : "Dark mode";
+  };
+  show();
+  system.addEventListener("change", show);
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.querySelector(".theme");
+    button.parentElement.hidden = false;
+    button.addEventListener("click", () => {
+      saved = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", saved); } catch { /* it still changes on this page */ }
+      show();
+    });
+    show();
+  });
+})();
+</script>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -13,7 +37,7 @@
 <header class="masthead">
   <nav class="container nav" aria-label="Main">
     <a class="wordmark" href="index.html">Katiba kwa Wote</a>
-    <ul><li><a href="index.html#lessons">Lessons</a></li><li><a href="where-to-go.html">Where to go</a></li><li><a href="letters.html">Letters</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="checklist.html">Checklist</a></li></ul>
+    <ul><li><a href="index.html#lessons">Lessons</a></li><li><a href="where-to-go.html">Where to go</a></li><li><a href="letters.html">Letters</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="checklist.html">Checklist</a></li><li hidden><button type="button" class="theme">Dark mode</button></li></ul>
   </nav>
 </header>
 <main id="main">
@@ -26,8 +50,8 @@
     <a class="quiet-link" href="#help">I need help right now</a></p>
   </div>
   <figure class="hero-art">
-    <img src="assets/img/01_otieno-roadside-1600.webp" srcset="assets/img/01_otieno-roadside-800.webp 800w, assets/img/01_otieno-roadside-1600.webp 1600w" sizes="(min-width: 60rem) 60vw, 100vw" width="1600" height="900" alt="At night, under a street lamp, a police officer stops a man walking home." fetchpriority="high">
-    <figcaption>Otieno, stopped on his way home. He has rights here; the course starts with which ones.</figcaption>
+    <img src="assets/img/05_kicc-queue-1600.webp" srcset="assets/img/05_kicc-queue-800.webp 800w, assets/img/05_kicc-queue-1600.webp 1600w" sizes="(min-width: 60rem) 60vw, 100vw" width="1600" height="900" alt="A long queue of people waiting beside a tall building." fetchpriority="high">
+    <figcaption>A long queue in Nairobi. The course starts with the rights every person in it has.</figcaption>
   </figure>
 </section>
 
@@ -229,7 +253,7 @@
     <p class="colophon-mark"><a href="index.html">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked 27 November 2026; lessons 9 to 11, the registration dates and the letters, 14 December 2026.</p>
+      and it takes no side in any election. Last checked 27 November 2026; lessons 9 to 11, the registration dates and the letters, 14 December 2026; the recall Bill, 23 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="https://github.com/sagebeme/katiba-kwa-wote/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="assets/fonts/OFL.txt">SIL Open Font License</a>).</p>

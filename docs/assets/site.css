@@ -1,6 +1,6 @@
-/* Hallmark · shape: course book (a home that is the contents page, then one long-document page per lesson) · genre: editorial · theme: custom (inherited from the author's video series palette) · job: learn, and find help now · idea: "every rule on the page is pinned to its Article, so a reader can check the law themselves" · vibe: "lamplit archive, plain talk, calm and honest"
- * paper: oklch(21.9% 0.008 85) umber, with reading sheets at oklch(92% 0.026 87) · accent: oklch(70.8% 0.122 85) ochre · display: Noto Serif Display · body: Noto Serif · hero: headline, one sentence and the start action beside the series' roadside illustration · nav: wordmark and five plain links, no button · footer: the wordmark returns large over two notes and three links · imagery: the author's own series illustrations · signature: the "what's happening to you?" finder, each answer carrying its Article and the number to call
- * axes: dark/roman-serif/warm · posture: committed (the series palette) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · shape: course book (a home that is the contents page, then one long-document page per lesson) · genre: editorial · theme: custom (daylight colours from the author's own series pictures) · job: learn, and find help now · idea: "every rule on the page is pinned to its Article, so a reader can check the law themselves" · vibe: "morning light, plain talk, calm and honest"
+ * paper: oklch(97.2% 0.012 88) off-white, with reading sheets at oklch(99% 0.006 88) · accent: oklch(43% 0.085 225) blue, sunrise yellow behind the finder only · display: Noto Serif Display · body: Noto Serif · hero: headline, one sentence and the start action beside the series' queue illustration · nav: wordmark and five plain links, no button · footer: the wordmark returns large over two notes and three links · imagery: the author's own series illustrations · signature: the "what's happening to you?" finder, each answer carrying its Article and the number to call
+ * axes: light and dark/roman-serif/warm · posture: committed (morning palette) · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · sweep: sloplint static 0 FAIL 0 WARN · render tier and finish review not run (no headless renderer installed); checked by hand in a browser at 1440, 768 and 375 */
 /* Hallmark · dismissed 58 · the static count adds all seven finder answers, which show one at a time once the script runs; the home page reads about 430 words */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: E, long lesson pages strain the 80-word screen; they are a Long Document shape and the home page keeps the budget */
@@ -23,9 +23,12 @@ strong { font-weight: 700; }
 .masthead { border-bottom: var(--rule-hair) solid var(--color-rule); }
 .nav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-sm) var(--space-xl); padding-block: var(--space-lg); }
 .wordmark { font-family: var(--font-display); font-size: var(--text-xl); text-decoration: none; color: var(--color-ink); }
-.nav ul { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); margin: 0; padding: 0; list-style: none; }
+.nav ul { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-xs) var(--space-lg); margin: 0; padding: 0; list-style: none; }
 .nav ul a { font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: none; white-space: nowrap; padding-block: var(--space-2xs); }
 .nav ul a:hover, .nav ul a[aria-current] { color: var(--color-accent); text-decoration: underline; }
+.theme { min-height: 0; padding: var(--space-2xs) 0; background: none; border: 0; color: var(--color-ink-2); font-size: var(--text-sm); text-decoration: underline; text-underline-offset: 0.2em; white-space: nowrap; cursor: pointer; }
+.theme:hover, .theme:active { color: var(--color-accent); }
+.theme:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
 .nav a:focus-visible, .wordmark:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
 
 /* Buttons and quiet links: one filled recipe for the whole site. */
@@ -37,7 +40,7 @@ strong { font-weight: 700; }
 .quiet-link:hover { color: var(--color-accent); }
 .quiet-link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 
-/* Hero: headline, one sentence, the start action, and Otieno at the roadside. */
+/* Hero: headline, one sentence, the start action, and the queue in daylight. */
 .hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; padding-block: var(--space-3xl) var(--section-gap-s); }
 .hero h1 { font-size: clamp(2.75rem, 4vw + 0.75rem, 4.75rem); }
 .lede { font-size: var(--text-lead); color: var(--color-ink-2); margin-top: var(--space-lg); max-width: 30ch; }
@@ -51,6 +54,7 @@ figcaption { font-size: var(--text-sm); color: var(--color-muted); margin-top: v
 .sheet-band figcaption, .sheet figcaption { color: var(--color-sheet-muted); }
 
 /* Finder: the signature. Without scripting every answer shows as a list. */
+.finder { --color-sheet: var(--color-sunrise); --color-sheet-rule: var(--color-sunrise-rule); --color-sheet-muted: var(--color-ink-2); }
 .finder-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); padding-block: var(--space-3xl); align-items: start; }
 .finder h2 { font-size: var(--text-section); max-width: 12ch; }
 .finder-tabs { display: none; margin: var(--space-xl) 0 0; padding: 0; list-style: none; }
@@ -120,7 +124,7 @@ cite.law { font-style: normal; color: var(--color-sheet-accent); font-variant-nu
 .checked-sw { grid-column: 2; color: var(--color-sheet-muted); }
 
 /* Colophon: the name returns, large. */
-.colophon { padding-block: var(--section-gap-s) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.colophon { padding-block: var(--section-gap-s) var(--space-2xl); background: var(--color-foot); color: var(--color-foot-ink); --color-ink: var(--color-foot-ink); --color-ink-2: var(--color-foot-ink); --color-muted: var(--color-foot-muted); --color-focus: var(--color-foot-ink); }
 .colophon-mark { font-family: var(--font-display); font-size: var(--text-display); line-height: 1; letter-spacing: var(--tracking-display); }
 .colophon-mark a { text-decoration: none; color: var(--color-ink); }
 .colophon-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 2fr); gap: var(--space-xl); margin-top: var(--space-xl); color: var(--color-muted); font-size: var(--text-sm); }

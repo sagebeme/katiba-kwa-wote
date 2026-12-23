@@ -6,6 +6,30 @@
 <title>Sources | Katiba kwa Wote</title>
 <meta name="description" content="Sources: part of a plain-language course on the Constitution of Kenya.">
 <link rel="preload" href="assets/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(() => {
+  const root = document.documentElement, system = matchMedia("(prefers-color-scheme: dark)");
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch { /* storage blocked: follow the device */ }
+  const show = () => {
+    root.dataset.theme = saved || (system.matches ? "dark" : "light");
+    const button = document.querySelector(".theme");
+    if (button) button.textContent = root.dataset.theme === "dark" ? "Light mode" : "Dark mode";
+  };
+  show();
+  system.addEventListener("change", show);
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.querySelector(".theme");
+    button.parentElement.hidden = false;
+    button.addEventListener("click", () => {
+      saved = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", saved); } catch { /* it still changes on this page */ }
+      show();
+    });
+    show();
+  });
+})();
+</script>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -13,7 +37,7 @@
 <header class="masthead">
   <nav class="container nav" aria-label="Main">
     <a class="wordmark" href="index.html">Katiba kwa Wote</a>
-    <ul><li><a href="index.html#lessons">Lessons</a></li><li><a href="where-to-go.html">Where to go</a></li><li><a href="letters.html">Letters</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="checklist.html">Checklist</a></li></ul>
+    <ul><li><a href="index.html#lessons">Lessons</a></li><li><a href="where-to-go.html">Where to go</a></li><li><a href="letters.html">Letters</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="checklist.html">Checklist</a></li><li hidden><button type="button" class="theme">Dark mode</button></li></ul>
   </nav>
 </header>
 <main id="main">
@@ -24,7 +48,8 @@
     <div class="sheet-inner">
       
       <div class="prose"><p>Every legal fact in this course was checked against the official text, not memory. This page says where each one
-comes from, so you can check it yourself. <strong>Checked on Friday, 27 November 2026</strong> (Lessons 9 to 11, the registration dates and the letters: <strong>Monday, 14 December 2026</strong>).</p>
+comes from, so you can check it yourself. <strong>Checked on Friday, 27 November 2026</strong> (Lessons 9 to 11, the registration dates and the letters: <strong>Monday, 14 December 2026</strong>; the recall Bill,
+late changes to Bills and when registration stops: <strong>Wednesday, 23 December 2026</strong>).</p>
 <h2 id="the-constitution">The Constitution</h2>
 <ul>
 <li><strong>The Constitution of Kenya, 2010</strong>, official text published by the National Council for Law Reporting (Kenya Law).</li>
@@ -179,6 +204,16 @@ comes from, so you can check it yourself. <strong>Checked on Friday, 27 November
 <td><a href="https://kenyalaw.org/akn/ke/judgment/kehc/2017/4648/eng@2017-07-14" rel="noopener">Kenya Law</a></td>
 </tr>
 <tr>
+<td><em>Law Society of Kenya v Attorney General &amp; another</em> [2016] KEHC 5101 (KLR), High Court, 26 May 2016</td>
+<td>Completely new changes brought in on the floor of the House, which were not in the published Bill and did not come from the public&rsquo;s views, broke Articles 10 and 118 (paras 253, 258)</td>
+<td><a href="https://kenyalaw.org/akn/ke/judgment/kehc/2016/5101/eng@2016-05-26" rel="noopener">Kenya Law</a></td>
+</tr>
+<tr>
+<td><em>Cabinet Secretary for the National Treasury and Planning &amp; 4 others v Okoiti &amp; 52 others</em>, Supreme Court Petitions E031, E032 and E033 of 2024, 29 October 2024 (we read the court&rsquo;s media summary, not the full judgment)</td>
+<td>Where new and substantive changes are made because of public participation, Parliament doesn&rsquo;t have to run it again</td>
+<td><a href="https://supremecourt.judiciary.go.ke/wp-content/plugins/download-attachments/includes/download.php?id=5231" rel="noopener">Supreme Court summary (PDF)</a></td>
+</tr>
+<tr>
 <td>The 2017 presidential election petition, Supreme Court, 1 September 2017</td>
 <td>Declared the presidential election invalid, 4 to 2; a fresh election was held on 26 October 2017 and upheld on 20 November 2017</td>
 <td><a href="https://www.theeastafrican.co.ke/tea/news/east-africa/supreme-court-votes-for-democracy-in-kenya-election-petition--1372696" rel="noopener">The EastAfrican</a>; <a href="https://www.jurist.org/news/2017/11/kenya-supreme-court-upholds-presidental-re-election-dnp" rel="noopener">Jurist, 20 Nov 2017</a></td>
@@ -253,6 +288,11 @@ comes from, so you can check it yourself. <strong>Checked on Friday, 27 November
 <li><strong>The Bill that could change how results are handled:</strong> <a href="https://www.the-star.co.ke/news/2026-10-23-elections-bill-what-mps-changed-ahead-of-2027-polls" rel="noopener">The Star, 23 October 2026</a>;
   <a href="https://www.the-star.co.ke/news/2026-11-16-senators-mps-in-standoff-over-election-laws" rel="noopener">The Star, 16 November 2026</a>;
   <a href="https://streamlinefeed.co.ke/news/kenya-election-law-reform-stalls-ahead-of-2027-poll" rel="noopener">streamlinefeed.co.ke, 11 December 2026</a>.</li>
+<li><strong>The same Bill on recalling MPs and Senators:</strong> <a href="https://orpp.or.ke/wp-content/uploads/2025/01/The-Elections-AmendmentNo.2-Bill-No.29-of-2024.pdf" rel="noopener">the Bill as published in May 2024 (PDF)</a>
+  (clauses 25 to 27; the one-third rule was added later, as clause 26A);
+  <a href="https://allafrica.com/stories/202610230041.html" rel="noopener">allAfrica, 23 October 2026</a>;
+  <a href="https://254news.com/mp-recall-threshold-assembly-one-third/" rel="noopener">254News, 22 October 2026</a>;
+  <a href="https://streamlinefeed.co.ke/news/christmas-recess-leaves-kenyas-election-reform-bills-in-limbo" rel="noopener">streamlinefeed.co.ke, 8 December 2026</a>.</li>
 <li><strong>IEBC commissioner on livestreaming &ldquo;as was done in 2022&rdquo;:</strong> <a href="https://streamlinefeed.co.ke/news/iebc-defends-seven-day-results-window-pledges-2022-style-livestream-for-2027" rel="noopener">streamlinefeed.co.ke, 3 December 2026</a>.</li>
 <li><strong>The forged &ldquo;6,000 polling stations&rdquo; notice (July 2022):</strong> Michael Asiedu, The Conversation, 2 August 2026,
   <a href="https://theconversation.com/election-misinformation-spreads-faster-than-facts-can-be-checked-3-insights-from-kenyas-experience-287529" rel="noopener">Election misinformation spreads faster than facts can be checked</a>.</li>
@@ -284,7 +324,10 @@ made-up characters from that series. Every fact taken from those materials was r
 <li><strong>Voting from hospital or home in 2027:</strong> the law allows it, but we found no arrangement announced.</li>
 <li><strong>Whether replacing a lost ID is free after 30 October 2026:</strong> we found no notice extending the free period.</li>
 <li><strong>Whether any MP or MCA recall has ever been completed:</strong> we found none, so it stays yet to be confirmed.</li>
-<li><strong>Whether Parliament replaced the MP recall rules struck down in 2017:</strong> we couldn&rsquo;t find that it did. Ask IEBC.</li>
+<li><strong>Whether Parliament replaced the MP recall rules struck down in 2017:</strong> we couldn&rsquo;t find that it did. A Bill
+  would change them, but the two Houses had not agreed by the reports we read, up to 11 December 2026. Ask IEBC.</li>
+<li><strong>Where the one-third recall rule came from:</strong> it wasn&rsquo;t in the Bill published in 2024. We couldn&rsquo;t confirm whether it
+  came from the public&rsquo;s comments.</li>
 <li><strong>The final outcome of the Nyandarua fees case:</strong> we haven&rsquo;t found the final ruling.</li>
 </ul></div>
     </div>
@@ -296,7 +339,7 @@ made-up characters from that series. Every fact taken from those materials was r
     <p class="colophon-mark"><a href="index.html">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked 27 November 2026; lessons 9 to 11, the registration dates and the letters, 14 December 2026.</p>
+      and it takes no side in any election. Last checked 27 November 2026; lessons 9 to 11, the registration dates and the letters, 14 December 2026; the recall Bill, 23 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="https://github.com/sagebeme/katiba-kwa-wote/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="assets/fonts/OFL.txt">SIL Open Font License</a>).</p>

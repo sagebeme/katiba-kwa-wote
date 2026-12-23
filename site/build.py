@@ -164,6 +164,34 @@ def render_markdown(src: Path, page: str, lesson_list: list[dict]) -> tuple[str,
     return title, tidy(summary), tidy(meta), wrap_citations(tidy(body))
 
 
+# Light or dark: the reader's own choice if they made one, else whatever their phone or computer uses. It runs in
+# <head> so the page never flashes the wrong colours. Without scripts the page is light and the switch stays hidden.
+THEME_SCRIPT = """<script>
+(() => {
+  const root = document.documentElement, system = matchMedia("(prefers-color-scheme: dark)");
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch { /* storage blocked: follow the device */ }
+  const show = () => {
+    root.dataset.theme = saved || (system.matches ? "dark" : "light");
+    const button = document.querySelector(".theme");
+    if (button) button.textContent = root.dataset.theme === "dark" ? "Light mode" : "Dark mode";
+  };
+  show();
+  system.addEventListener("change", show);
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.querySelector(".theme");
+    button.parentElement.hidden = false;
+    button.addEventListener("click", () => {
+      saved = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", saved); } catch { /* it still changes on this page */ }
+      show();
+    });
+    show();
+  });
+})();
+</script>"""
+
+
 def shell(page: str, title: str, description: str, main: str, current: str = "") -> str:
     """Wrap a page's <main> in the shared document, nav and footer."""
     links = "".join(
@@ -178,6 +206,7 @@ def shell(page: str, title: str, description: str, main: str, current: str = "")
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
 <link rel="preload" href="{rel(page, 'assets/fonts/NotoSerif-Regular.woff2')}" as="font" type="font/woff2" crossorigin>
+{THEME_SCRIPT}
 <link rel="stylesheet" href="{css}">
 </head>
 <body>
@@ -185,7 +214,7 @@ def shell(page: str, title: str, description: str, main: str, current: str = "")
 <header class="masthead">
   <nav class="container nav" aria-label="Main">
     <a class="wordmark" href="{rel(page, 'index.html')}">Katiba kwa Wote</a>
-    <ul>{links}</ul>
+    <ul>{links}<li hidden><button type="button" class="theme">Dark mode</button></li></ul>
   </nav>
 </header>
 <main id="main">
@@ -196,7 +225,7 @@ def shell(page: str, title: str, description: str, main: str, current: str = "")
     <p class="colophon-mark"><a href="{rel(page, 'index.html')}">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked {CHECKED}; lessons 9 to 11, the registration dates and the letters, 14 December 2026.</p>
+      and it takes no side in any election. Last checked {CHECKED}; lessons 9 to 11, the registration dates and the letters, 14 December 2026; the recall Bill, 23 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="{REPO_URL}/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="{rel(page, 'assets/fonts/OFL.txt')}">SIL Open Font License</a>).</p>
@@ -387,8 +416,8 @@ def home(all_lessons: list[dict]) -> str:
     <a class="quiet-link" href="#help">I need help right now</a></p>
   </div>
   <figure class="hero-art">
-    {picture(page, "01_otieno-roadside", "At night, under a street lamp, a police officer stops a man walking home.", eager=True)}
-    <figcaption>Otieno, stopped on his way home. He has rights here; the course starts with which ones.</figcaption>
+    {picture(page, "05_kicc-queue", "A long queue of people waiting beside a tall building.", eager=True)}
+    <figcaption>A long queue in Nairobi. The course starts with the rights every person in it has.</figcaption>
   </figure>
 </section>
 
