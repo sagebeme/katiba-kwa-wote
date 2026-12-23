@@ -196,7 +196,7 @@ def shell(page: str, title: str, description: str, main: str, current: str = "")
     <p class="colophon-mark"><a href="{rel(page, 'index.html')}">Katiba kwa Wote</a></p>
     <div class="colophon-grid">
       <p>A plain-language course on the Constitution of Kenya, 2010. It explains the law; it is not legal advice,
-      and it takes no side in any election. Last checked {CHECKED}; lessons 9 to 11, the registration dates and the letters, 14 December 2026.</p>
+      and it takes no side in any election. Last checked {CHECKED}; lessons 9 to 11, the registration dates and the letters, 14 December 2026; the recall Bill, 23 December 2026.</p>
       <p>Illustrations from the author’s video series on the Constitution. Text licensed
       <a href="{REPO_URL}/blob/main/LICENSE" rel="noopener">CC BY 4.0</a>. Typeset in Noto Serif
       (<a href="{rel(page, 'assets/fonts/OFL.txt')}">SIL Open Font License</a>).</p>

@@ -1,7 +1,8 @@
 # Sources
 
 Every legal fact in this course was checked against the official text, not memory. This page says where each one
-comes from, so you can check it yourself. **Checked on Friday, 27 November 2026** (Lessons 9 to 11, the registration dates and the letters: **Monday, 14 December 2026**).
+comes from, so you can check it yourself. **Checked on Friday, 27 November 2026** (Lessons 9 to 11, the registration dates and the letters: **Monday, 14 December 2026**; the recall Bill,
+late changes to Bills and when registration stops: **Wednesday, 23 December 2026**).
 
 ## The Constitution
 
@@ -49,6 +50,8 @@ comes from, so you can check it yourself. **Checked on Friday, 27 November 2026*
 | Case | What it decided | Source |
 |---|---|---|
 | *Katiba Institute & another v Attorney General & another*, Constitutional Petition 209 of 2016, High Court, 14 July 2017 | Declared parts of the recall rules for MPs (Elections Act ss.45, 46, 48) and MCAs (County Governments Act ss.27, 28) unconstitutional | [Kenya Law](https://kenyalaw.org/akn/ke/judgment/kehc/2017/4648/eng@2017-07-14) |
+| *Law Society of Kenya v Attorney General & another* [2016] KEHC 5101 (KLR), High Court, 26 May 2016 | Completely new changes brought in on the floor of the House, which were not in the published Bill and did not come from the public's views, broke Articles 10 and 118 (paras 253, 258) | [Kenya Law](https://kenyalaw.org/akn/ke/judgment/kehc/2016/5101/eng@2016-05-26) |
+| *Cabinet Secretary for the National Treasury and Planning & 4 others v Okoiti & 52 others*, Supreme Court Petitions E031, E032 and E033 of 2024, 29 October 2024 (we read the court's media summary, not the full judgment) | Where new and substantive changes are made because of public participation, Parliament doesn't have to run it again | [Supreme Court summary (PDF)](https://supremecourt.judiciary.go.ke/wp-content/plugins/download-attachments/includes/download.php?id=5231) |
 | The 2017 presidential election petition, Supreme Court, 1 September 2017 | Declared the presidential election invalid, 4 to 2; a fresh election was held on 26 October 2017 and upheld on 20 November 2017 | [The EastAfrican](https://www.theeastafrican.co.ke/tea/news/east-africa/supreme-court-votes-for-democracy-in-kenya-election-petition--1372696); [Jurist, 20 Nov 2017](https://www.jurist.org/news/2017/11/kenya-supreme-court-upholds-presidental-re-election-dnp) |
 | Willie Kimani murder trial, High Court, verdict 22 July 2022, sentences 3 February 2023 | Three police officers and an informer convicted; one officer acquitted | [Al Jazeera, 3 Feb 2023](https://www.aljazeera.com/news/2023/2/3/kenyan-policemen-sentenced-for-killing-of-human-rights-lawyer); [Nation timeline](https://nation.africa/kenya/news/willie-kimani-murder-a-timeline-3888308) |
 | Nyandarua traders' petition, High Court, May 2024 | Status quo order on licence and permit fees while the case was heard. Final outcome **yet to be confirmed** | [The Standard, 30 May 2024](https://standardmedia.co.ke/sports/amp/central/article/2001496205/www.digger.co.ke) |
@@ -92,6 +95,11 @@ Every contact on [WHERE-TO-GO.md](WHERE-TO-GO.md) came from these pages:
 - **The Bill that could change how results are handled:** [The Star, 23 October 2026](https://www.the-star.co.ke/news/2026-10-23-elections-bill-what-mps-changed-ahead-of-2027-polls);
   [The Star, 16 November 2026](https://www.the-star.co.ke/news/2026-11-16-senators-mps-in-standoff-over-election-laws);
   [streamlinefeed.co.ke, 11 December 2026](https://streamlinefeed.co.ke/news/kenya-election-law-reform-stalls-ahead-of-2027-poll).
+- **The same Bill on recalling MPs and Senators:** [the Bill as published in May 2024 (PDF)](https://orpp.or.ke/wp-content/uploads/2025/01/The-Elections-AmendmentNo.2-Bill-No.29-of-2024.pdf)
+  (clauses 25 to 27; the one-third rule was added later, as clause 26A);
+  [allAfrica, 23 October 2026](https://allafrica.com/stories/202610230041.html);
+  [254News, 22 October 2026](https://254news.com/mp-recall-threshold-assembly-one-third/);
+  [streamlinefeed.co.ke, 8 December 2026](https://streamlinefeed.co.ke/news/christmas-recess-leaves-kenyas-election-reform-bills-in-limbo).
 - **IEBC commissioner on livestreaming "as was done in 2022":** [streamlinefeed.co.ke, 3 December 2026](https://streamlinefeed.co.ke/news/iebc-defends-seven-day-results-window-pledges-2022-style-livestream-for-2027).
 - **The forged "6,000 polling stations" notice (July 2022):** Michael Asiedu, The Conversation, 2 August 2026,
   [Election misinformation spreads faster than facts can be checked](https://theconversation.com/election-misinformation-spreads-faster-than-facts-can-be-checked-3-insights-from-kenyas-experience-287529).
@@ -125,5 +133,8 @@ made-up characters from that series. Every fact taken from those materials was r
 - **Voting from hospital or home in 2027:** the law allows it, but we found no arrangement announced.
 - **Whether replacing a lost ID is free after 30 October 2026:** we found no notice extending the free period.
 - **Whether any MP or MCA recall has ever been completed:** we found none, so it stays yet to be confirmed.
-- **Whether Parliament replaced the MP recall rules struck down in 2017:** we couldn't find that it did. Ask IEBC.
+- **Whether Parliament replaced the MP recall rules struck down in 2017:** we couldn't find that it did. A Bill
+  would change them, but the two Houses had not agreed by the reports we read, up to 11 December 2026. Ask IEBC.
+- **Where the one-third recall rule came from:** it wasn't in the Bill published in 2024. We couldn't confirm whether it
+  came from the public's comments.
 - **The final outcome of the Nyandarua fees case:** we haven't found the final ruling.

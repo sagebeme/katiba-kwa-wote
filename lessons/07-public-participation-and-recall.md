@@ -56,6 +56,22 @@ confirmed, as of Friday, 27 November 2026**.
 A forum you attend, a written comment you hand in, and a petition with signatures all leave a record. If an assembly
 ignores the public, that record is what a court looks at.
 
+## When MPs change a Bill after you've spoken
+
+You read the Bill, you send your comment, and then MPs add something new just before the final vote. Is that allowed?
+It depends on where the change came from:
+
+- **Something completely new:** in 2016 the High Court cancelled a late change to how the Chief Justice is chosen. It
+  wasn't in the Bill the public saw, and it didn't come from the public's comments. The court said that broke
+  Articles 10 and 118
+  ([judgment on Kenya Law](https://kenyalaw.org/akn/ke/judgment/kehc/2016/5101/eng@2016-05-26)).
+- **Something that came from the public's comments:** in 2024 the Supreme Court said Parliament doesn't have to ask the
+  public again
+  ([official summary (PDF)](https://supremecourt.judiciary.go.ke/wp-content/plugins/download-attachments/includes/download.php?id=5231)).
+
+MPs must give you a fair chance to be heard. They don't have to agree with you. So **keep a copy of the Bill you
+commented on**, and compare it with the version that passes.
+
 ## How to take part, step by step
 
 1. **Watch for notices.** County websites, county assembly notice boards, the chief's office, local radio and
@@ -103,6 +119,20 @@ were struck down at the same time, and Parliament rewrote the MCA rules in 2020.
 
 What that means for you: **the right to recall your MP is in the Constitution, but the exact steps today are not
 settled.** Before you start, ask IEBC and a lawyer.
+
+**A change is being discussed. It is not law yet** (last checked 23 December 2026). On 22 October 2026 the National
+Assembly passed its version of the Elections (Amendment) (No. 2) Bill, 2024. It would change how much support a recall
+needs:
+
+| | The Act today | What the National Assembly wants |
+|---|---|---|
+| **Recalling an MP** | 30% of the constituency's registered voters, with at least 15% in more than half of its wards (s.46) | One third of registered voters in **every ward** |
+| **Recalling a Senator** | 30% of the county's registered voters, with at least 15% in more than half of its wards (s.46) | One third of registered voters in **every constituency** of the county |
+
+So one ward could be enough to stop the recall of an MP. The Senate must agree before this becomes law, and Parliament
+went on its December break without an agreed version
+([254News, 22 October 2026](https://254news.com/mp-recall-threshold-assembly-one-third/);
+[streamlinefeed.co.ke, 8 December 2026](https://streamlinefeed.co.ke/news/christmas-recess-leaves-kenyas-election-reform-bills-in-limbo)).
 
 **Has any recall actually succeeded?** We searched and couldn't find a completed recall of an MP or MCA. That is **yet
 to be confirmed, as of Friday, 27 November 2026**. If you know of one, open an issue with the source.
