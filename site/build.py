@@ -387,8 +387,8 @@ def home(all_lessons: list[dict]) -> str:
     <a class="quiet-link" href="#help">I need help right now</a></p>
   </div>
   <figure class="hero-art">
-    {picture(page, "01_otieno-roadside", "At night, under a street lamp, a police officer stops a man walking home.", eager=True)}
-    <figcaption>Otieno, stopped on his way home. He has rights here; the course starts with which ones.</figcaption>
+    {picture(page, "05_kicc-queue", "A long queue of people waiting beside a tall building.", eager=True)}
+    <figcaption>A long queue in Nairobi. The course starts with the rights every person in it has.</figcaption>
   </figure>
 </section>
 
