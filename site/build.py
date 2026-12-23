@@ -41,9 +41,9 @@ LESSON_ART = {
     "06": ("17_market-gate-dawn", "Two figures at a market gate at dawn: a trader and a county askari."),
     "07": ("22_akinyi-stall", "A trader standing behind her market stall of tomatoes."),
     "08": ("06_courthouse", "The front of a courthouse with columns and wide steps."),
-    "09": ("09_phone-forwarded", "A phone showing a message forwarded many times, with the words: Is this true? Check first."),
+    "09": ("09_phone-forwarded", "A phone in daylight with a magnifying glass beside it. Its message, forwarded many times, says: Is this true? Check first."),
     "10": ("05_fingerprint-and-id", "A finger held above a fingerprint reader, with an ID card beside it."),
-    "11": ("11_results-form", "A made-up results form, with the line for total valid votes circled in red."),
+    "11": ("11_results-form", "A made-up results form taped to a blue door, with the line for total valid votes circled in red."),
 }
 
 NAV = [("Lessons", "index.html#lessons"), ("Where to go", "where-to-go.html"), ("Letters", "letters.html"),
