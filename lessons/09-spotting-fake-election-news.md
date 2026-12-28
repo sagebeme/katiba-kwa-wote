@@ -55,6 +55,24 @@ Computers can now copy a person's voice and face. You often can't tell by lookin
 eyes alone. Ask the same question: **did this person say it on their own page, or to a known news station?** If the
 only copy is the one in your group, treat it as unconfirmed.
 
+### "I asked an AI"
+
+ChatGPT, Gemini, Meta AI and other chat apps answer in seconds, and they sound sure. They can still be wrong. In a
+2025 study, journalists in 18 countries checked more than 3,000 answers about the news from four AI apps, ChatGPT and Gemini among them. **Almost half
+(45%) had at least one serious problem.** One in five had major mistakes, such as made-up details or old information
+(BBC and European Broadcasting Union, October 2025).
+
+An AI is useful for explaining a hard word, or putting a long notice in simple language. It isn't proof. So:
+
+- **For anything that changes** (dates, polling stations, candidates, results), go to [iebc.or.ke](https://www.iebc.or.ke),
+  not to an AI. Its information may be old.
+- **For a rule, ask "Which Article says that?"** Then open the
+  [Constitution on Kenya Law](https://kenyalaw.org/akn/ke/act/2010/constitution) and read that Article yourself. An AI can give
+  an Article number that says something else.
+- **Don't ask an AI whether a photo or voice note is real** and stop there. Do the two-minute check.
+- **Keep your ID number, and other people's numbers, out of the chat.**
+- **Don't forward an AI's answer as news.** "ChatGPT said so" is not a source.
+
 ## Messages that try to take your vote
 
 These are the ones to check first:
