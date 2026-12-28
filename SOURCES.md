@@ -106,6 +106,8 @@ Every contact on [WHERE-TO-GO.md](WHERE-TO-GO.md) came from these pages:
 - **The fake CNN and BBC videos (July 2017):** [Africanews, 29 July 2017](https://www.africanews.com/2017/07/29/fake-news-imitating-foreign-media-reports-hit-kenya-elections/);
   [CNN, 31 July 2017](https://amp.cnn.com/cnn/2017/07/31/africa/kenya-election-fake-news).
 - **The "Paul Mwangi signed Form 34C" story (August 2022):** [The Star, 18 August 2022](https://www.the-star.co.ke/news/2022-08-18-false-railas-lawyer-paul-mwangi-did-not-sign-form-34c), produced with PesaCheck.
+- **Mistakes in AI apps' answers about the news (October 2025):** [BBC Media Centre, 22 October 2025](https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content),
+  on the study led by the BBC for the European Broadcasting Union (ChatGPT, Copilot, Gemini and Perplexity; read 29 December 2026).
 
 ## Where the stories come from
 
